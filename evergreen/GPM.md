@@ -34,3 +34,6 @@ Start with a small structure: STATE, working artifacts and checkpoints as needed
 
 ## Limits and provenance
 GPM builds on the earlier Git-backed SPM v0.2 methodology, retaining Resume / Work / Checkpoint, selective retrieval and explicit precedence. This public draft is an evolved explanation, not a claim of validated universal performance. Git does not guarantee factual accuracy, complete Construction History, successful recovery, authorization or conflict-free collaboration. Test those properties under stated conditions.
+
+## Decision preservation
+IWL.md (or an equivalent existing ledger) is a standard responsibility. Record consequential accepted decisions and rationale with stable identifiers and explicit supersession. Human-requested or assistant-recommended event-driven checkpoints consolidate milestones before context-induced drift threatens continuity. See ARCHITECTURE.md and OPERATING_CYCLE.md. No per-turn writes or fixed context threshold are required.
