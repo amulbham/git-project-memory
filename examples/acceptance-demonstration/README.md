@@ -1,0 +1,3 @@
+# Acceptance demonstration — planned worked example
+No completed run yet. This example will annotate a reviewed actual execution of the synthetic research fixture, not fabricate a successful history. See ../../tests/RUN_TESTS.md and ../../tests/fixtures/RESEARCH_SCENARIO.md.
+After execution, link the fixture repository, exact milestone commits, evolving artifacts, decision records, checkpoints, generated handoffs and reviewed result record. Explain what each stage illustrates and disclose failures or gaps. Preserve native Git history rather than copying every snapshot. This is separate from the planned curated real article example. New adopters may inspect the completed example as optional onboarding guidance; local resumption does not require it.
