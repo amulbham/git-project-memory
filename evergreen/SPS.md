@@ -1,5 +1,5 @@
 # Shared Project State (SPS)
-Status: reconciled review draft v0.2
+Status: reconciled review draft v0.3
 
 ## Foundation
 Shared Project State is the persistent, addressable representation of a project's current work, relevant developmental records and governing decisions, accessible to authorized participants across sessions.
@@ -26,3 +26,6 @@ Shared boards, documents, databases and repositories can realize SPS to differen
 
 ## Boundaries
 Persistence depends on retention and access. Shared state does not guarantee truth, complete history, model equivalence, safe concurrent writes or successful continuation. Human or explicitly delegated authority governs consequential changes.
+
+## Work-centered persistence
+The persistent object is the evolving work itself: artifacts, selected developmental records, governing decisions and relationships between retained versions. Session recovery serves that work, rather than being the end in itself. Authorized projects can reference and evaluate one another's work without transferring intellectual authority. This capability is substrate-independent.
