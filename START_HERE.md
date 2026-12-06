@@ -7,6 +7,6 @@ Design: [Architecture](evergreen/ARCHITECTURE.md).
 Operate: [Operating cycle](evergreen/OPERATING_CYCLE.md).
 Adapt: [Initialization](evergreen/INITIALIZATION.md).
 
-All five are review drafts. IWL and cadence proposals are pending approval. Templates, examples and prompts are planned.
+All five are review drafts. IWL responsibility and event-driven cadence are approved; detailed drafts remain under review. Templates, examples and prompts are planned.
 
 Contributors: read [STATE](STATE.md) and [HANDOFF](HANDOFF.md), confirm ref and current gate. Propose consequential changes before writing. Local project instructions are not universal requirements. Historical decisions do not grant new authorization.
