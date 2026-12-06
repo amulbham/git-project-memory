@@ -1,9 +1,12 @@
 # Start here
 
-This is the development branch of Git Project Memory. The methodology is under review.
+Development branch of Git Project Memory; methodology under review.
 
-To learn: read [SPS](evergreen/SPS.md), then [GPM](evergreen/GPM.md). Architecture, operating cycle and initialization guides are planned, not yet available.
+Learn: [SPS](evergreen/SPS.md), [GPM](evergreen/GPM.md).
+Design: [Architecture](evergreen/ARCHITECTURE.md).
+Operate: [Operating cycle](evergreen/OPERATING_CYCLE.md).
+Adapt: [Initialization](evergreen/INITIALIZATION.md).
 
-To contribute to this repository: read [STATE](STATE.md) and [HANDOFF](HANDOFF.md), confirm branch and current gate, and propose changes before consequential writes. These local project instructions are not universal GPM requirements.
+All five are review drafts. IWL and cadence proposals are pending approval. Templates, examples and prompts are planned.
 
-Do not treat draft material as released or historical decisions as new authorization.
+Contributors: read [STATE](STATE.md) and [HANDOFF](HANDOFF.md), confirm ref and current gate. Propose consequential changes before writing. Local project instructions are not universal requirements. Historical decisions do not grant new authorization.
