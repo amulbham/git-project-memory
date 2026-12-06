@@ -12,3 +12,5 @@ All five are review drafts. IWL responsibility and event-driven cadence are appr
 Contributors: read [STATE](STATE.md) and [HANDOFF](HANDOFF.md), confirm ref and current gate. Propose consequential changes before writing. Local project instructions are not universal requirements. Historical decisions do not grant new authorization.
 
 Test: [Run acceptance tests](tests/RUN_TESTS.md). Optional [acceptance worked example](examples/acceptance-demonstration/README.md) is planned, not completed.
+
+First demonstration evidence: [RUN-001](tests/results/RUN-001/RESULT.md). Worked example remains pending.
