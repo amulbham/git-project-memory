@@ -1,0 +1,2 @@
+# Verify project state
+Reconcile the current project-local GPM records read-only. Confirm repository/ref, authoritative assets, STATE, relevant IWL decisions and checkpoint references. Identify stale links, conflicting authority, missing rationale, unverified claims and uncommitted changes. Distinguish recorded approval from factual verification. Report findings and propose corrections before consequential writes. Do not reread evergreen guidance unless needed to resolve a methodology question.
