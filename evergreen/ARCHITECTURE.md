@@ -1,5 +1,5 @@
 # GPM architecture
-Status: v0.3 reconciled review draft. IWL responsibility and event-driven cadence approved; wording remains under review.
+Status: v0.4 targeted refinement review draft. IWL responsibility and event-driven cadence approved; wording remains under review.
 
 GPM combines native Git infrastructure, intentional memory structure and operating procedures. See SPS.md and GPM.md.
 
@@ -36,10 +36,12 @@ Example (synthetic):
 | D-001 | YYYY-MM-DD | Use a single manuscript to avoid competing current drafts | Accepted by owner | assets/manuscript.md |
 | D-002 | YYYY-MM-DD | Replace D-001 with separate review branch because parallel review is required | Accepted by owner; supersedes D-001 | branch policy |
 
+Preserve consequential intellectual status: proposed, accepted, explicitly rejected, considered but unselected, superseded, unresolved, or addressed within a stated scope. These are distinctions, not a mandatory enumeration. Addressing a question does not imply final artifact acceptance. Attribute rationale to its actual source: owner-stated reasons, assistant interpretations and unknown rationale must remain distinguishable.
+
 Optional extensions: open questions, evidence and deferred ideas. Keep ledger entries concise; link longer reasoning to checkpoints. Do not silently reinterpret prior decisions.
 
 ## Authority
-Resolve current branch/ref and explicit precedence. STATE routes to current artifacts; IWL explains accepted decisions and supersession; checkpoints preserve milestone context; Git establishes retained versions. None alone proves factual truth. Escalate conflicts instead of choosing solely by timestamp.
+Resolve current branch/ref and explicit precedence. STATE routes to current artifacts; IWL explains accepted decisions and supersession; checkpoints preserve milestone context; Git establishes retained versions. None alone proves factual truth. Escalate conflicts instead of choosing solely by timestamp. Keep STATE focused on current governing state and HANDOFF on current navigation and conventions; retain historical instructions in Git and checkpoints. If historical material remains inline, explicitly mark its supersession and make controlling instructions prominent.
 
 ## Asset lifecycle and native Git versioning
 Prefer one authoritative living asset for ordinary revisions (e.g. outline, manuscript, glossary). Use Git commits, diffs and optionally tags to recover historical states rather than multiplying versioned filenames. Preserve distinct assets when independent use, publication, release, comparison, retention or coexistence warrants it. Branches can support competing development lines. Checkpoints remain intentional milestone records, not duplicate snapshots of every asset; link exact retained versions where useful. Declare the current authoritative asset and preserve release provenance. Git history depends on retention and access; archive separately where those requirements warrant it.

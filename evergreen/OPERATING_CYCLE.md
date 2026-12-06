@@ -1,8 +1,8 @@
 # GPM operating cycle
-Status: v0.3 reconciled review draft; event-driven cadence and IWL responsibility approved.
+Status: v0.4 targeted refinement review draft; event-driven cadence and IWL responsibility approved.
 
 ## Resume
-Resolve project address, intended branch and current ref. Check freshness. Read STATE, relevant IWL entries and selected checkpoints/artifacts. Report objective, accepted decisions, gaps and next authorized action. Do not replay all history by default. Resolve the purpose-specific asset map and authoritative versions; retrieve only the work and memory records relevant to the task.
+Resolve project address, intended branch and current ref. Compare the live HEAD with any supplied anchor; report divergence and reconcile before proceeding. Pin retrieval to the resolved commit wherever tooling permits; disclose if a consistent snapshot cannot be established. Read STATE, relevant IWL entries and selected checkpoints/artifacts. Report objective, accepted decisions, gaps and next authorized action. Reconcile the relevant decisions and checkpoint claims against the actual authoritative artifact and relevant diff, not just against other memory records. Identify current controlling instructions and distinguish superseded history. Do not replay all history by default. Resolve the purpose-specific asset map and authoritative versions; retrieve only the work and memory records relevant to the task.
 
 ## Work
 Develop proposals and evaluate evidence in active context. Capture consequential decision candidates. Distinguish approval of direction, artifact acceptance, verification and execution permission. Avoid writes for ordinary discussion.
@@ -15,7 +15,7 @@ Develop proposals and evaluate evidence in active context. Capture consequential
 - Periodic review (optional): reconcile stale links, open decisions, supersession, evidence and next gates. Frequency depends on project activity.
 
 ## Checkpoint and commit
-Check current ref and permission. Prepare affected purpose-specific assets, ledger entries and milestone checkpoint where warranted. Link decision IDs to affected assets and their retained versions where useful; preserve external references with freshness and access limits. Update STATE last in the prepared bundle. Verify consistency and freshness, then commit the coherent bundle where tooling supports it; otherwise disclose partial writes and reconcile before handoff. Narrate what changed and why. Push only with authorization. Read back exact committed state. If concurrent changes or conflicting authority appear, stop and reconcile rather than overwrite.
+Recheck live HEAD against the inspected snapshot and confirm permission. Prepare affected purpose-specific assets, ledger entries and milestone checkpoint where warranted. Link decision IDs to affected assets and their retained versions where useful; preserve external references with freshness and access limits. Update STATE last in the prepared bundle. Verify consistency and freshness, then commit the coherent bundle where tooling supports it; otherwise disclose partial writes and reconcile before handoff. Narrate what changed and why. Push only with authorization. Read back exact committed state. If concurrent changes or conflicting authority appear, stop and reconcile rather than overwrite.
 
 A checkpoint is written for someone who was not present. It is not a transcript. An IWL entry is a compact decision record; a checkpoint captures the broader milestone. Link rather than duplicate. Do not fabricate missing rationale or evidence.
 
