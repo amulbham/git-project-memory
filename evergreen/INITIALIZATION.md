@@ -1,0 +1,12 @@
+# Initialize or adapt GPM
+Status: v0.1 review draft.
+
+1. Inspect the target project read-only: objective, existing files, Git refs, roles, constraints, evidence and approval boundaries.
+2. Identify which SPS responsibilities are already satisfied and where continuity gaps exist.
+3. Select the smallest useful architecture. Propose STATE, working artifacts, a decision ledger (IWL or equivalent, proposed standard) and checkpoints as needed. Add HANDOFF and specialized records only when useful. Map existing documents rather than duplicating them.
+4. Propose authority, branch strategy, decision capture and milestone cadence, including how to resolve conflicting records and protect private information.
+5. Present exact paths, changes, rationale and unresolved questions for approval. No automatic scaffolding, migration, push or publication.
+6. Initialize authorized records, preserving known provenance and explicitly marking unknown historical rationale. Verify readback.
+7. Test a fresh session using the project reference: recover current objective, accepted decisions, reasons, unresolved issues and next authorized action. Record exact conditions and gaps. Test reversible writeback separately.
+
+Research and development templates are planned reference structures, not mandatory layouts. The public worked example will be curated separately. No requirement for full private history or broad permissions. See ARCHITECTURE.md and OPERATING_CYCLE.md.
