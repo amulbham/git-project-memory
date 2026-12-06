@@ -1,0 +1,3 @@
+# RUN-002 — evaluator contribution milestone
+
+Prior companion anchor 5374b475ebb2c88d469d15a4be1115a0e33e19ab. Under approved evaluator preservation cadence, record owner-approved B hybrid policy and independent verification of scoped contribution. Four changed files inspected, parent verified, three retained files compared unchanged. D-013 resolves Q-005 at policy scope; Q-004 unresolved; prior decisions preserved. Minor file-count discrepancy and inherited table formatting flaw retained. Public curated evidence only; private exact refs and raw logs remain in evaluator conversation. Next generated B handoff, fresh C read-only recovery, final evidence reconciliation. No fixture writes, manuscript edits or main promotion. Formal acceptance incomplete.
