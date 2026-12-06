@@ -1,5 +1,5 @@
 # Shared Project State (SPS)
-Status: review draft v0.1
+Status: reconciled review draft v0.2
 
 ## Foundation
 Shared Project State is the persistent, addressable representation of a project's current work, relevant developmental records and governing decisions, accessible to authorized participants across sessions.
@@ -13,7 +13,7 @@ A useful SPS answers four questions:
 - Why? Relevant rationale, alternatives, evidence and constraints.
 - What governs continuation? Accepted decisions, authority and unresolved issues.
 
-These are responsibilities, not mandatory filenames. The amount of retained detail should reflect the project.
+These are invariant memory responsibilities, not mandatory filenames. The work itself is purpose-dependent: a manuscript and its editorial artifacts, or a software project and its tickets, specifications and code. SPS includes both the current work (or authoritative references to it) and records that enable its continuation. The amount of retained detail should reflect the project.
 
 ## Continuity by reference
 A successor receives a project address and retrieves relevant records. It checks freshness, authority and gaps before proposing continuation. Access alone does not establish correct recovery or permission to modify state.
