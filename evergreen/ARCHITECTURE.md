@@ -40,3 +40,6 @@ Optional extensions: open questions, evidence and deferred ideas. Keep ledger en
 
 ## Authority
 Resolve current branch/ref and explicit precedence. STATE routes to current artifacts; IWL explains accepted decisions and supersession; checkpoints preserve milestone context; Git establishes retained versions. None alone proves factual truth. Escalate conflicts instead of choosing solely by timestamp.
+
+## Asset lifecycle and native Git versioning
+Prefer one authoritative living asset for ordinary revisions (e.g. outline, manuscript, glossary). Use Git commits, diffs and optionally tags to recover historical states rather than multiplying versioned filenames. Preserve distinct assets when independent use, publication, release, comparison, retention or coexistence warrants it. Branches can support competing development lines. Checkpoints remain intentional milestone records, not duplicate snapshots of every asset; link exact retained versions where useful. Declare the current authoritative asset and preserve release provenance. Git history depends on retention and access; archive separately where those requirements warrant it.
