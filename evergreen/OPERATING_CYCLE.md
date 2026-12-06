@@ -21,3 +21,6 @@ A checkpoint is written for someone who was not present. It is not a transcript.
 
 ## Checkpoint initiation and context drift
 The human may request a checkpoint at any time. The assistant should proactively recommend one after consequential decisions accumulate, at a meaningful milestone, or when continuity is at risk. Preserve accepted decisions promptly in the IWL at an authorized write boundary; checkpoint broader context before it becomes difficult to recover. Context length is a secondary signal, not a fixed threshold. Re-read relevant authoritative records during the same session when needed, not only at handoff. This is intended to mitigate lost-in-the-middle and decision drift, not a demonstrated guarantee or measured improvement. Recommendation does not confer write permission.
+
+## Asset revision convention
+For ordinary revisions update the authoritative living asset and rely on retained Git history. Create a separate versioned asset only when independent use, release, comparison or retention warrants it. Record consequential lifecycle decisions in IWL and update STATE references when authority changes. Do not duplicate working files merely to preserve a revision.
