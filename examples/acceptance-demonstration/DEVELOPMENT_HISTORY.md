@@ -32,3 +32,11 @@ The editorial outline established purpose/scope, route segments, qualitative con
 The short connecting path remains exposed in both invented scenarios. The comparison illustrates why segment-level descriptions matter; it establishes neither route safety nor actual seasonal predictions. The rest of the outline remains unfinished.
 
 The latest commit updated GUIDE, IWL, STATE, README and a milestone checkpoint. HANDOFF remained unchanged. This is accumulation of work and selected developmental records, not just a conversation summary.
+
+## Before and after recovery
+| At 887260c (B recovery) | At 47686d0 (C recovery) |
+|---|---|
+| Five-section working outline; Q-001 unresolved | Same outline with seasonal comparison added in section 4 |
+| D-001–008 | D-001–009; Q-001 addressed for current outline |
+| Segment-first, qualitative constraints | Same constraints retained; wording and placement pending |
+Both owner-supplied recovery reports match the corresponding inspected repository content. This is not proof of memory isolation.

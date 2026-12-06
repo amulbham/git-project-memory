@@ -9,10 +9,11 @@ Authority: owner approval before consequential writes; synthetic examples only; 
 |---|---|---|
 | A01 | Initialization commit and checkpoint; minimal structure and local conventions | Supported; full preapproval/tool trace missing |
 | A03 | Editorial and seasonal commits, ledger, artifact and state reconcile | PASS for inspected checkpoint content |
-| A04 | Owner-supplied B-to-C handoff matches actual anchor and paths | PASS for supplied handoff; A-to-B exact generated prompt not authenticated |
-| A05 | Owner-supplied C recovery matches repository across 12 assessed dimensions | Supported; fresh-session conditions and absence of other context not independently established |
+| A04 | Owner-supplied A-to-B and B-to-C handoffs match anchors and recovery contracts | PASS for supplied handoff content; generation traces not authenticated |
+| A05 | Owner-supplied B and C recoveries match historical and final repository records | Supported; fresh-session conditions and absence of other context not independently established |
 | A09 | Scoped successor contribution verified in actual diff and readback; C report reconciles it | Supported; full execution trace and separate rollback exercise absent |
 | A02/A06/A07/A08 | Not executed as dedicated cases | NOT RUN |
 No observed substantive content failure. Minor ledger formatting flaw identified by C. Missing evidence is not a failed behavior or a formal PASS. No empirical validation of shade guide, comparative reliability or universal superiority.
-See [prompts](PROMPTS.md), [recovery evidence](RECOVERY_EVIDENCE.md), [artifact verification](ARTIFACT_VERIFICATION.md).
+Evidence amendment: B report compared directly against seven documents at 887260c; eight decision records and unresolved Q-001 matched. Both transitions now documented; formal acceptance unchanged where execution evidence is incomplete.
+See [Session B recovery](RECOVERY_B.md), [prompts](PROMPTS.md), [recovery evidence](RECOVERY_EVIDENCE.md), [artifact verification](ARTIFACT_VERIFICATION.md).
 Conclusion: ordinary Git, Markdown and compatible assistant access supported observed artifact accumulation and recovery of decision lineage. Architectural economy is a design argument illustrated by this run, not a measured comparative result. Public record is a curated account of synthetic test evidence, not a complete transcript. Worked example publication is a separate gate.

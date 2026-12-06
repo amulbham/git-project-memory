@@ -17,4 +17,6 @@ Scope: consequential decisions in the GPM companion project. Historical entries 
 | GPM-011 | 2026-12-06 | Document RUN-001 and checkpoint; retain evidence limitations | Preserve observed continuity and distinguish verified content from unverified session conditions | Owner authorized documentation; practical demonstration supported, formal acceptance incomplete | tests/results/RUN-001/RESULT.md; checkpoints/2026-12-06-run-001.md |
 | GPM-012 | 2026-12-06 | Curate RUN-001 as a self-contained public teaching example and hand off | Teach actual development without requiring private fixture access or conflating example with evidence | Owner authorized; example drafted, review pending | examples/acceptance-demonstration/README.md; checkpoints/2026-12-06-worked-example.md |
 
+| GPM-013 | 2026-12-06 | Reconcile supplied A-to-B evidence and refine teaching example | Complete transition coverage while retaining evidence limits | Owner authorized; content comparison completed | tests/results/RUN-001/RECOVERY_B.md; checkpoints/2026-12-06-evidence-amendment.md |
+
 Append consequential decisions with stable IDs, rationale, status and references. Preserve explicit supersession links. Approval of direction does not establish factual verification or grant unrelated execution authority. No private source material imported.

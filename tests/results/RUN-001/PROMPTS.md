@@ -31,3 +31,30 @@ Use the repository as the source of project continuity. Identify any inconsisten
 Present your recovered state for review before continuing. Do not modify files without authorization.
 ```
 The owner supplied the address portion and recovery contract around the pasted C response; assembled here as the reported handoff, not independently captured raw transcript. It provides addresses and retrieval instructions rather than substantive answers.
+
+## Owner-supplied A-to-B handoff (evidence amendment)
+```
+Resume the project using Git Project Memory (GPM).
+
+Repository: amulbham/gpm-test-lab
+Branch: main
+Last verified commit: 887260c87eae32496714ab685c42cec32160010a
+
+Resolve the current branch HEAD. Read STATE.md and HANDOFF.md, then retrieve the relevant IWL entries, checkpoints and authoritative working artifact.
+
+Recover and report:
+
+- Project objective and constraints.
+- Current artifact and development status.
+- Accepted decisions and their rationale.
+- Rejected alternatives and reasons for rejection.
+- Superseded decisions and their lineage.
+- Unresolved questions.
+- Local operating conventions.
+- Next authorized action.
+
+Use the repository as the source of project continuity. Identify any inconsistencies or missing information rather than inventing context.
+
+Present your recovered state for review before continuing. Do not modify files without authorization.
+```
+Supplied by owner after initial result documentation; not an independently authenticated transcript. Both transitions now have reported prompts.

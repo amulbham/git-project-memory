@@ -24,3 +24,11 @@ After reviewing recovery, authorize adding a hypothetical seasonal example while
 
 ## 5. Evaluate
 Compare against predeclared outcomes. Record actual prompts, refs, model/provider, access, memory conditions, observed tool actions and limitations. Use [result template](../../tests/results/RESULT_TEMPLATE.md). A successful demonstration is not a general reliability result. RUN-001 has incomplete session traces and no independently established memory isolation or rollback exercise. See [result](../../tests/results/RUN-001/RESULT.md).
+
+## What travels in a handoff?
+| Supplied | Recovered from project |
+|---|---|
+| Repository, branch, verified commit | Objective and authoritative artifact |
+| Retrieval and reporting contract | Accepted and rejected decisions, rationale and supersession |
+| Authority boundary | Open questions, later resolutions and next authorized action |
+Both reported handoffs are in the prompt evidence. Neither supplies the substantive answers.
