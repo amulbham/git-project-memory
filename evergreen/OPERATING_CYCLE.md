@@ -24,3 +24,6 @@ The human may request a checkpoint at any time. The assistant should proactively
 
 ## Asset revision convention
 For ordinary revisions update the authoritative living asset and rely on retained Git history. Create a separate versioned asset only when independent use, release, comparison or retention warrants it. Record consequential lifecycle decisions in IWL and update STATE references when authority changes. Do not duplicate working files merely to preserve a revision.
+
+## Local operating commands and session handoff
+Once onboarded, project-local conventions define 'Let's checkpoint' as the broad preservation operation, not mandatory creation of a checkpoint file. 'Prepare a handoff and give me the prompt for a new chat' invokes checkpoint reconciliation, creates or updates HANDOFF when needed and generates a concise project-specific resume prompt with verified repository/ref, paths, task and authority boundary. Subsequent sessions read local records; evergreen guidance is needed only for onboarding, missing conventions or deliberate methodology changes. See ../prompts/README.md.
