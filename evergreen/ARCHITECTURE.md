@@ -1,14 +1,26 @@
 # GPM architecture
-Status: v0.1 review draft. IWL responsibility and event-driven cadence approved; wording remains under review.
+Status: v0.2 reconciled review draft. IWL responsibility and event-driven cadence approved; wording remains under review.
 
 GPM combines native Git infrastructure, intentional memory structure and operating procedures. See SPS.md and GPM.md.
+
+## Invariant memory layer and purpose-dependent asset layer
+The invariant layer standardizes responsibilities and preservation conventions, not mandatory directory layouts. STATE, IWL or equivalent, and event-driven milestone checkpoints describe and preserve the development of the work. Git supplies the retained version history across both layers. The asset layer contains the actual purpose-specific work and authoritative references; it is not necessarily a directory named assets. Some artifacts (such as a ticket or review record) also carry memory responsibilities. Map them explicitly rather than duplicate them.
+
+| Responsibility | Research example | Development example |
+|---|---|---|
+| Current state | STATE.md | planner/STATE.md |
+| Decision lineage | IWL.md | IWL.md or architecture decision register |
+| Milestone context | checkpoints/ | planner/checkpoints/ |
+| Purpose-specific assets | manuscript, outline, through-line, glossary, figures | roadmap, tickets, specifications, code, tests, audits |
+
+Examples are illustrative, not required layouts. A project may distribute these responsibilities across scoped workspaces and branches; resolve authority and references explicitly.
 
 ## Document responsibilities
 | Record | Responsibility |
 |---|---|
 | STATE.md | Current objective, accepted work, authority, blockers and next gate |
 | IWL.md | Standard decision ledger: consequential decisions, rationale and lineage |
-| assets or existing working files | Actual work products |
+| Purpose-specific assets or authoritative references | Actual work products |
 | checkpoints/ | Milestone reasoning records and recovery context |
 | HANDOFF.md | Stable navigation and operating instructions when needed |
 | Git history | Retained committed content and transitions |
