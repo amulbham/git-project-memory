@@ -1,5 +1,5 @@
 # GPM architecture
-Status: v0.1 review draft. IWL standard and cadence proposals require author review.
+Status: v0.1 review draft. IWL responsibility and event-driven cadence approved; wording remains under review.
 
 GPM combines native Git infrastructure, intentional memory structure and operating procedures. See SPS.md and GPM.md.
 
@@ -7,7 +7,7 @@ GPM combines native Git infrastructure, intentional memory structure and operati
 | Record | Responsibility |
 |---|---|
 | STATE.md | Current objective, accepted work, authority, blockers and next gate |
-| IWL.md | Proposed standard decision ledger: consequential decisions, rationale and lineage |
+| IWL.md | Standard decision ledger: consequential decisions, rationale and lineage |
 | assets or existing working files | Actual work products |
 | checkpoints/ | Milestone reasoning records and recovery context |
 | HANDOFF.md | Stable navigation and operating instructions when needed |
@@ -15,7 +15,7 @@ GPM combines native Git infrastructure, intentional memory structure and operati
 
 Minimal suggested structure: STATE.md, IWL.md, working files and checkpoints/ as needed. An empty ledger may be initialized; existing equivalent decision records can satisfy its responsibility. Do not duplicate existing systems. Developed projects may add through-line, glossary, evidence register and domain-specific records. Coordinated projects may add scoped roles, tickets, branch policies and verification records. These are scaling patterns, not maturity requirements.
 
-## Proposed Intellectual Work Ledger (IWL)
+## Intellectual Work Ledger (IWL)
 Use a Markdown ledger with stable IDs, date, decision, rationale, status and affected artifact references. Include authority, alternatives, evidence and supersession links when material. Record consequential choices, not every turn. Preserve prior decisions and append explicit supersession or correction events. An accepted decision is not necessarily a verified factual claim or permission to execute. Proposed entries remain proposals until approved. Git history preserves edits but the ledger should expose meaningful lineage without requiring exhaustive diff traversal.
 
 Example (synthetic):
