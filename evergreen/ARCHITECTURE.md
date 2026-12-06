@@ -1,5 +1,5 @@
 # GPM architecture
-Status: v0.2 reconciled review draft. IWL responsibility and event-driven cadence approved; wording remains under review.
+Status: v0.3 reconciled review draft. IWL responsibility and event-driven cadence approved; wording remains under review.
 
 GPM combines native Git infrastructure, intentional memory structure and operating procedures. See SPS.md and GPM.md.
 
@@ -43,3 +43,6 @@ Resolve current branch/ref and explicit precedence. STATE routes to current arti
 
 ## Asset lifecycle and native Git versioning
 Prefer one authoritative living asset for ordinary revisions (e.g. outline, manuscript, glossary). Use Git commits, diffs and optionally tags to recover historical states rather than multiplying versioned filenames. Preserve distinct assets when independent use, publication, release, comparison, retention or coexistence warrants it. Branches can support competing development lines. Checkpoints remain intentional milestone records, not duplicate snapshots of every asset; link exact retained versions where useful. Declare the current authoritative asset and preserve release provenance. Git history depends on retention and access; archive separately where those requirements warrant it.
+
+## Optional program-level organization
+Multiple projects may retain independent STATE, IWL, assets and checkpoints while a program hub maintains a project map, related-work references and integration conventions. The hub routes discovery, not intellectual authority. Working branches can be read before integration; separate repositories are also valid. Preserve source repository, ref or commit, path, evidence status and relevant constraints when referencing work. A monorepo, staging branch and program hub are optional scaling patterns.
