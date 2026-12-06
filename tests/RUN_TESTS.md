@@ -1,5 +1,5 @@
 # Run GPM acceptance tests — single entry point
-Protocol v0.1 approved by owner 2026-12-06. No runs yet.
+Protocol v0.1 approved by owner 2026-12-06. First demonstration: results/RUN-001/RESULT.md (limitations documented).
 1. Read TEST_PROTOCOL.md. Select case(s) and record intended methodology commit.
 2. Create or designate an isolated disposable test repository with explicit write permission. Do not use this methodology repository as the mutable test target. Use fixtures/RESEARCH_SCENARIO.md for the first chain.
 3. Evaluator retains expected outcomes separately from participant prompts. Start a fresh chat with the onboarding prompt and fixture task; approve only the intended changes. Record exact prompts and observed tool actions.
