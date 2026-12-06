@@ -7,3 +7,6 @@ Asset navigation: [purpose-dependent locations]
 Boundaries: [permissions, publication and escalation constraints]
 
 <!-- Stable navigation, not a second mutable STATE. Verify live refs and current instructions before action. -->
+
+Methodology reference: [GPM reference/ref used at onboarding]
+Local commands: 'Let's checkpoint' reconciles relevant authorized records; 'Prepare a handoff and give me the prompt for a new chat' additionally prepares a project-specific resume prompt. No routine evergreen reread required. Specify local write boundaries above.
