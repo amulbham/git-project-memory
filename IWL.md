@@ -1,0 +1,12 @@
+# Intellectual Work Ledger (IWL)
+
+Scope: consequential decisions in the GPM companion project. Historical entries reconstructed from author-approved discussion and repository records on 2026-12-05; not a complete Construction History. All entries below are accepted directions, not final prose or validated performance claims.
+
+| ID | Recorded | Decision | Rationale | Status | References |
+|---|---|---|---|---|---|
+| GPM-001 | 2026-12-05 | Establish SPS as the general architectural concept | Separate substrate-independent continuity from implementation | Accepted by owner | evergreen/SPS.md |
+| GPM-002 | 2026-12-05 | Adopt GPM as forward-looking name for Git-backed SPM | Name the specific technological realization; retain historical provenance | Accepted by owner; refines GPM-001 | evergreen/GPM.md; historical blueprint |
+| GPM-003 | 2026-12-05 | Standardize IWL or equivalent decision register | Make consequential decisions and reasons selectively recoverable | Accepted by owner | evergreen/ARCHITECTURE.md |
+| GPM-004 | 2026-12-05 | Use event-driven preservation, initiated by human request or assistant recommendation after core decisions | Reduce risk of core decisions becoming buried in growing context; avoid per-turn overhead | Accepted by owner; complements GPM-003 | evergreen/OPERATING_CYCLE.md |
+
+Append consequential decisions with stable IDs, rationale, status and references. Preserve explicit supersession links. Approval of direction does not establish factual verification or grant unrelated execution authority. No private source material imported.
