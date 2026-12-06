@@ -5,4 +5,4 @@ Repository: amulbham/git-project-memory. Work on development, not main. Read STA
 Preserve consequential rationale and unresolved questions. Obtain approval before consequential changes or publication of examples. Never copy private history wholesale. Main promotion requires separate review.
 
 ## Current controlling gate — 2026-12-06
-Read STATE, IWL GPM-001–011, checkpoints/2026-12-06-run-001.md and tests/results/RUN-001/RESULT.md. Review result, then propose publication-safe worked example for owner approval. Cross-provider run and remaining tests pending. No main promotion or private transcript import.
+Read STATE, IWL GPM-001–012, checkpoints/2026-12-06-worked-example.md, tests/results/RUN-001/RESULT.md and examples/acceptance-demonstration/README.md plus linked history/walkthrough. Review example and propose warranted methodology refinements, RUN-002 cross-provider design and article reconciliation. No main promotion or private source import; no manuscript changes without separate approval.
