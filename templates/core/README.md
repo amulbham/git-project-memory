@@ -1,0 +1,2 @@
+# Core memory templates
+Review drafts. Copy or adapt responsibilities, not necessarily paths. Replace placeholders with verified project information; do not invent historical rationale. STATE and IWL (or equivalents) are standard; checkpoints event-driven; HANDOFF optional. Purpose-dependent assets remain in their appropriate locations. Prefer living files and native Git history; preserve distinct release assets when justified. See ../../evergreen/ARCHITECTURE.md and ../../evergreen/OPERATING_CYCLE.md.
