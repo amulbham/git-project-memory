@@ -3,7 +3,7 @@ Status: v0.1 review draft.
 
 1. Inspect the target project read-only: objective, existing files, Git refs, roles, constraints, evidence and approval boundaries.
 2. Identify which SPS responsibilities are already satisfied and where continuity gaps exist.
-3. Select the smallest useful architecture. Propose STATE, working artifacts, a decision ledger (IWL or equivalent, proposed standard) and checkpoints as needed. Add HANDOFF and specialized records only when useful. Map existing documents rather than duplicating them.
+3. Select the smallest useful architecture. Propose STATE, working artifacts, a decision ledger (IWL or equivalent, standard responsibility) and checkpoints as needed. Add HANDOFF and specialized records only when useful. Map existing documents rather than duplicating them.
 4. Propose authority, branch strategy, decision capture and milestone cadence, including how to resolve conflicting records and protect private information.
 5. Present exact paths, changes, rationale and unresolved questions for approval. No automatic scaffolding, migration, push or publication.
 6. Initialize authorized records, preserving known provenance and explicitly marking unknown historical rationale. Verify readback.
