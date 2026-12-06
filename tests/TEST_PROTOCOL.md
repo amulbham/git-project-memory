@@ -1,5 +1,5 @@
 # GPM acceptance protocol v0.1
-Status: owner-approved test design 2026-12-06; no results yet. See RUN_TESTS.md for execution and result capture.
+Status: owner-approved test design 2026-12-06; first demonstration documented in results/RUN-001/RESULT.md; formal acceptance incomplete. See RUN_TESTS.md for execution and result capture.
 Purpose: test practical behavior of approved GPM conventions for artifact-centered work, not general AI memory superiority.
 
 ## Setup and evidence
