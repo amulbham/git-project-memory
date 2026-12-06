@@ -1,5 +1,5 @@
 # Git Project Memory (GPM)
-Status: reconciled review draft v0.2
+Status: reconciled review draft v0.3
 
 ## Definition
 Git Project Memory is a Git-based architecture and operating methodology for constructing, maintaining and recovering [Shared Project State](SPS.md). Previously developed under the name Shared Project Memory (SPM), GPM names the specific Git-backed methodology. Historical references to that methodology remain valid; other shared-memory architectures are not necessarily GPM.
@@ -33,7 +33,10 @@ Checkpoint: preserve consequential outcomes and rationale, update current state,
 Start with STATE, IWL or equivalent, purpose-specific working artifacts and checkpoints as needed. Preserve common memory responsibilities while adapting the asset layout to the project. Add specialized records only when they serve a responsibility. A monorepo is an optional scaling pattern, not a requirement.
 
 ## Limits and provenance
-GPM builds on the earlier Git-backed SPM v0.2 methodology, retaining Resume / Work / Checkpoint, selective retrieval and explicit precedence. This public draft is an evolved explanation, not a claim of validated universal performance. Git does not guarantee factual accuracy, complete Construction History, successful recovery, authorization or conflict-free collaboration. Test those properties under stated conditions.
+GPM builds on the earlier Git-backed SPM v0.3 methodology, retaining Resume / Work / Checkpoint, selective retrieval and explicit precedence. This public draft is an evolved explanation, not a claim of validated universal performance. Git does not guarantee factual accuracy, complete Construction History, successful recovery, authorization or conflict-free collaboration. Test those properties under stated conditions.
 
 ## Decision preservation
 IWL.md (or an equivalent existing ledger) is a standard responsibility. Record consequential accepted decisions and rationale with stable identifiers and explicit supersession. Human-requested or assistant-recommended event-driven checkpoints consolidate milestones before context-induced drift threatens continuity. See ARCHITECTURE.md and OPERATING_CYCLE.md. No per-turn writes or fixed context threshold are required.
+
+## Cumulative work and reuse
+GPM supports cumulative artifact development, reconsideration of prior states, parallel exploration, selective cross-project reuse and extraction of reusable methodology. Git refs and paths allow authorized readers to inspect actual work before integration. These are supported capabilities, not guarantees of discovery, correct adoption, productivity or comparative superiority.
