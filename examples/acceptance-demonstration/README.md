@@ -1,3 +1,25 @@
-# Acceptance demonstration — planned worked example
-No completed run yet. This example will annotate a reviewed actual execution of the synthetic research fixture, not fabricate a successful history. See ../../tests/RUN_TESTS.md and ../../tests/fixtures/RESEARCH_SCENARIO.md.
-After execution, link the fixture repository, exact milestone commits, evolving artifacts, decision records, checkpoints, generated handoffs and reviewed result record. Explain what each stage illustrates and disclose failures or gaps. Preserve native Git history rather than copying every snapshot. This is separate from the planned curated real article example. New adopters may inspect the completed example as optional onboarding guidance; local resumption does not require it.
+# Worked example — The Route Shade Guide
+A small, actual GPM demonstration conducted on December 6, 2026 (RUN-001). This curated teaching example is readable without access to the original fixture. It uses synthetic guide content and selected verified development records, not private transcripts or a fabricated repository history.
+
+## Start here
+- [Development history](DEVELOPMENT_HISTORY.md): see how the artifact and decisions evolved.
+- [Walkthrough](WALKTHROUGH.md): reproduce the operating cycle in your own disposable repository.
+- [Acceptance evidence](../../tests/results/RUN-001/RESULT.md): assess the observed run and its limitations.
+
+## Architecture observed
+```
+gpm-test-lab/
+  README.md
+  STATE.md
+  HANDOFF.md
+  IWL.md
+  GUIDE.md
+  checkpoints/
+    2026-12-06-initialization.md
+    2026-12-06-editorial-direction.md
+    2026-12-06-seasonal-example.md
+```
+STATE routes current work; IWL preserves decisions and rationale; HANDOFF defines local recovery and authority; GUIDE is the living deliverable; checkpoints preserve milestone context; Git retains versions. No extra branches or duplicate working assets were needed for this small standalone project.
+
+## What this illustrates
+Initialize once, work, checkpoint, handoff, resume, continue, verify. Three sessions were reported by the owner; the final recovery response and committed artifact evolution were reviewed. The final handoff supplied a project address and recovery contract, not the substantive answers. The example illustrates architectural economy and continuity by reference, not universal reliability or empirical shade assessment. Full session traces, memory isolation and separate rollback remain unverified. This is distinct from the planned real article example.
