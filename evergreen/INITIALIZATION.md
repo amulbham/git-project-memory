@@ -9,6 +9,6 @@ Status: v0.2 reconciled review draft.
 6. Initialize authorized records, preserving known provenance and explicitly marking unknown historical rationale. Verify readback.
 7. Test a fresh session using the project reference: recover current objective, accepted decisions, reasons, unresolved issues and next authorized action. Record exact conditions and gaps. Test reversible writeback separately.
 
-Research and development templates are planned reference structures, not mandatory layouts. The public worked example will be curated separately. No requirement for full private history or broad permissions. See ARCHITECTURE.md and OPERATING_CYCLE.md.
+Research and development templates (../templates/research-project/README.md and ../templates/development-project/README.md) are draft reference structures, not mandatory layouts. The public worked example will be curated separately. No requirement for full private history or broad permissions. See ARCHITECTURE.md and OPERATING_CYCLE.md.
 
 During asset mapping, identify living authoritative files, independently retained releases and any necessary parallel alternatives. Prefer native Git history over redundant versioned copies; preserve existing archives where required. Propose migration rather than deleting historical assets automatically.
