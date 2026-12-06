@@ -1,5 +1,5 @@
 # Initialize or adapt GPM
-Status: v0.2 reconciled review draft.
+Status: v0.3 reconciled review draft.
 
 1. Inspect the target project read-only: objective, existing files, Git refs, roles, constraints, evidence and approval boundaries.
 2. Identify which SPS responsibilities are already satisfied and where continuity gaps exist.
@@ -14,3 +14,6 @@ Research and development templates (../templates/research-project/README.md and 
 During asset mapping, identify living authoritative files, independently retained releases and any necessary parallel alternatives. Prefer native Git history over redundant versioned copies; preserve existing archives where required. Propose migration rather than deleting historical assets automatically.
 
 Establish local shorthand and handoff/resume contracts during onboarding. Record the methodology reference used and local adaptations. Future sessions recover local state rather than loading the evergreen library again by default.
+
+## Connected projects
+Determine whether the project is standalone or part of an existing ecosystem. Identify related projects, shared assets, local authority and integration conventions. Reuse existing navigation and relationship maps where useful; propose a program hub only when coordination warrants it. Do not require a monorepo or universal branching policy.
