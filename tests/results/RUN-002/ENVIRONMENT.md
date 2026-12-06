@@ -1,3 +1,5 @@
 # Environment
 
 Owner-operated synthetic community garden fixture, private Git repository, main-only. Methodology pinned as in RESULT.md. Session A ChatGPT (exact model unknown); B Claude Sonnet 4.6 (owner reported); C Grok planned. Owner reports fresh Claude instance and exact generated handoff transfer. Memory isolation, exact access mechanism, full tool traces and absence of other context unverified. Claude output contains MBP-style instructions/formatting; possible preexisting instruction context, not proof of memory leakage. No timing/token comparison. Evaluator independently inspected repository records using GitHub access. Private identifiers and raw logs withheld from public summary.
+
+Final amendment: C Grok (owner reported; exact model, fresh-session isolation and access mechanism unconfirmed). C response contains MBP header reporting tools:none despite repository retrieval claims; execution trace unavailable. No authenticated proof of exclusive repository context. Final fixture HEAD independently checked unchanged.

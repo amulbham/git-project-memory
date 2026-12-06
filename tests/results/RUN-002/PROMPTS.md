@@ -4,3 +4,5 @@ A: adopt pinned methodology for short hypothetical garden guide; propose minimal
 
 ## Contribution amendment
 Owner authorized hybrid policy with rationale that different shared responsibilities may benefit from different arrangements, coordinator chooses within functional structure. Resolve Q-005 at editorial policy level; update relevant outline sections and add one short hypothetical example; preserve all other decisions and Q-004; no full drafting; checkpoint and verify. Owner supplied B completion report. B-to-C prompt pending.
+
+Final amendment: B generated handoff supplied by owner after local handoff command. Same recovery contract as A-to-B (repository, branch, updated exact anchor, STATE/HANDOFF/IWL/checkpoint/artifact, decision statuses and rationale, question lineage/scope, authority, reconcile before writes, no prior conversation reliance). No hybrid policy answer in prompt. Owner supplied subsequent Grok recovery. Exact private prompts remain in evaluator conversation; separate archive pending.
