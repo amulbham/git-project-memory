@@ -1,5 +1,5 @@
 # GPM operating cycle
-Status: v0.2 reconciled review draft; event-driven cadence and IWL responsibility approved.
+Status: v0.3 reconciled review draft; event-driven cadence and IWL responsibility approved.
 
 ## Resume
 Resolve project address, intended branch and current ref. Check freshness. Read STATE, relevant IWL entries and selected checkpoints/artifacts. Report objective, accepted decisions, gaps and next authorized action. Do not replay all history by default. Resolve the purpose-specific asset map and authoritative versions; retrieve only the work and memory records relevant to the task.
@@ -27,3 +27,6 @@ For ordinary revisions update the authoritative living asset and rely on retaine
 
 ## Local operating commands and session handoff
 Once onboarded, project-local conventions define 'Let's checkpoint' as the broad preservation operation, not mandatory creation of a checkpoint file. 'Prepare a handoff and give me the prompt for a new chat' invokes checkpoint reconciliation, creates or updates HANDOFF when needed and generates a concise project-specific resume prompt with verified repository/ref, paths, task and authority boundary. Subsequent sessions read local records; evergreen guidance is needed only for onboarding, missing conventions or deliberate methodology changes. See ../prompts/README.md.
+
+## Cross-project work
+Reference: inspect authorized source artifacts at the relevant ref, with their local state and evidence boundaries. Adoption: evaluate applicability in the receiving project, preserve provenance and record consequential accepted decisions locally. Integration: reconcile selected workstreams under separately authorized scope and verify resulting state. Reading does not require merging; adoption does not import source authority; merging does not validate claims. Checkpoint relevant relationships and unresolved dependencies when consequential.
