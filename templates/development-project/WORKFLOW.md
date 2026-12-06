@@ -1,0 +1,3 @@
+# Development operating example
+Synthetic scenario, not empirical evidence.
+A planner recovers current STATE, IWL, roadmap and relevant ticket. The owner approves a bounded design decision; record it in IWL and update the ticket/specification. An authorized executor implements against the agreed ref and reports actual test evidence. A reviewer or owner evaluates the result. Checkpoint the milestone, update STATE and verify retained records. Release or deployment is a separate gate if required by project policy. A new planner can recover accepted scope, rationale, evidence and next gate without inheriting the original chat.
