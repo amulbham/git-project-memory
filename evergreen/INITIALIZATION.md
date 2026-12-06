@@ -1,9 +1,9 @@
 # Initialize or adapt GPM
-Status: v0.1 review draft.
+Status: v0.2 reconciled review draft.
 
 1. Inspect the target project read-only: objective, existing files, Git refs, roles, constraints, evidence and approval boundaries.
 2. Identify which SPS responsibilities are already satisfied and where continuity gaps exist.
-3. Select the smallest useful architecture. Propose STATE, working artifacts, a decision ledger (IWL or equivalent, standard responsibility) and checkpoints as needed. Add HANDOFF and specialized records only when useful. Map existing documents rather than duplicating them.
+3. Separate invariant memory responsibilities from purpose-dependent assets. Inventory actual work products, their locations, authoritative versions and relationships. Select the smallest useful architecture. Propose STATE, working artifacts, a decision ledger (IWL or equivalent, standard responsibility) and checkpoints as needed. Add HANDOFF and specialized records only when useful. Map existing documents rather than duplicating them. A paper may use manuscript, outline and figures; a development project may use tickets, roadmap, code and tests. Do not impose a generic assets/ directory or research-specific records on an existing project.
 4. Propose authority, branch strategy, decision capture and milestone cadence, including how to resolve conflicting records and protect private information.
 5. Present exact paths, changes, rationale and unresolved questions for approval. No automatic scaffolding, migration, push or publication.
 6. Initialize authorized records, preserving known provenance and explicitly marking unknown historical rationale. Verify readback.
