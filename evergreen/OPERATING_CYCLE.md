@@ -1,5 +1,5 @@
 # GPM operating cycle
-Status: v0.1 review draft; cadence and IWL proposal pending approval.
+Status: v0.1 review draft; event-driven cadence and IWL responsibility approved.
 
 ## Resume
 Resolve project address, intended branch and current ref. Check freshness. Read STATE, relevant IWL entries and selected checkpoints/artifacts. Report objective, accepted decisions, gaps and next authorized action. Do not replay all history by default.
@@ -7,7 +7,7 @@ Resolve project address, intended branch and current ref. Check freshness. Read 
 ## Work
 Develop proposals and evaluate evidence in active context. Capture consequential decision candidates. Distinguish approval of direction, artifact acceptance, verification and execution permission. Avoid writes for ordinary discussion.
 
-## Proposed event-driven cadence
+## Event-driven cadence
 - Routine work: no mandatory repository update each turn.
 - Consequential accepted decision: record IWL entry at next authorized coherent write; update affected artifacts and STATE if needed. Do not wait for session end if loss would matter.
 - Meaningful milestone: create a checkpoint with context, constraints, decisions/reasons, alternatives, aligned outputs, open issues and resume point; reference ledger IDs.
@@ -18,3 +18,6 @@ Develop proposals and evaluate evidence in active context. Capture consequential
 Check current ref and permission. Prepare affected artifacts, ledger entries and milestone checkpoint where warranted. Update STATE last in the prepared bundle. Verify consistency and freshness, then commit the coherent bundle where tooling supports it; otherwise disclose partial writes and reconcile before handoff. Narrate what changed and why. Push only with authorization. Read back exact committed state. If concurrent changes or conflicting authority appear, stop and reconcile rather than overwrite.
 
 A checkpoint is written for someone who was not present. It is not a transcript. An IWL entry is a compact decision record; a checkpoint captures the broader milestone. Link rather than duplicate. Do not fabricate missing rationale or evidence.
+
+## Checkpoint initiation and context drift
+The human may request a checkpoint at any time. The assistant should proactively recommend one after consequential decisions accumulate, at a meaningful milestone, or when continuity is at risk. Preserve accepted decisions promptly in the IWL at an authorized write boundary; checkpoint broader context before it becomes difficult to recover. Context length is a secondary signal, not a fixed threshold. Re-read relevant authoritative records during the same session when needed, not only at handoff. This is intended to mitigate lost-in-the-middle and decision drift, not a demonstrated guarantee or measured improvement. Recommendation does not confer write permission.
