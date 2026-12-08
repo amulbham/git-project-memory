@@ -9,3 +9,6 @@ Read STATE, IWL GPM-001–018, checkpoints/2026-12-06-worked-example.md, tests/r
 
 ## 2026-12-08 observational walkthrough
 Author approved observational RUN-001 walkthrough for companion development. All 12 historical user inputs included; private chat links excluded; assistant outcomes labeled summaries. Observation precedes optional adoption; project state is curated, chats are working surfaces. No release/main promotion or fixture changes. Next RUN-002 observational draft, then lightweight adoption guide.
+
+## 2026-12-08 RUN-002 observational walkthrough
+Author approved RUN-002 observational companion transfer, including historical fixture identifiers in eight prompt blocks. Private chat links excluded; Claude later instructions summarized. RUN-001 and RUN-002 observational walkthroughs now on development. Next lightweight adoption guide. No main promotion or fixture changes.
