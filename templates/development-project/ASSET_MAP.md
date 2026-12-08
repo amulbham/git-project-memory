@@ -9,3 +9,5 @@ Illustrative paths; adapt to existing project.
 | src/ and tests/ | Implementation and executable checks | Native Git revisions |
 | releases/ | Independently retained releases | Optional |
 A ticket or decision record may satisfy multiple responsibilities. IWL indexes consequential decisions and links existing rationale. Branch state is not proof of deployment. Resolve exact refs and evidence.
+
+Start with existing code/tests/docs and core memory responsibilities. Roadmap, tickets and specifications are optional for A, useful as shared planning artifacts for B, and may be formalized for C. Separate audits, role contracts and release records only where justified; deployment safeguards apply whenever deployment is in scope.

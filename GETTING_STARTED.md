@@ -62,3 +62,7 @@ The project is the unit of continuity. The chat is a working surface. Preserve r
 - [Route Shade Guide](examples/acceptance-demonstration/WALKTHROUGH.md)
 - [Community Garden Coordinator's Guide](examples/cross-provider-demonstration/WALKTHROUGH.md)
 - [Detailed operating prompts](prompts/README.md)
+
+## Coding projects
+
+Start with [the development reference](templates/development-project/README.md): one coding agent across sessions, optional separate planning and coding environments, or advanced governed roles. Use the same initialization, checkpoint and handoff prompts. Before clearing context, verify retained state and account for uncommitted/local-only work. A checkpoint does not authorize deployment or unrelated changes.

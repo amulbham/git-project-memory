@@ -15,3 +15,6 @@ Author approved RUN-002 observational companion transfer, including historical f
 
 ## Reader adoption — 2026-12-08
 Author approved lightweight reader adoption guide; GETTING_STARTED.md available on development. Four reusable prompts and generated resume; compatible access, proportional architecture, review and authority boundaries retained. Release ref reconciliation pending. Next annotated research and website Planner case studies. No main promotion.
+
+## Progressive development adoption — 2026-12-08
+Author approved progressive development adoption: A single coding agent across replaceable sessions is primary; B separate planning and coding environments share approved artifacts; C governed multi-role website workflow is advanced optional reference. A/B are proposed patterns, not additional completed experiments. Checkpoint and verify retained state before clearing context or switching; account for uncommitted/local-only work and access. No implied merge, push or release authority.

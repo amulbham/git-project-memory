@@ -1,6 +1,18 @@
 # Development project reference
 Annotated reference, not a populated historical example. Adapt ../core/ templates. All placeholders are synthetic.
 
+## A — One coding agent, successive sessions (default starting point)
+
+Keep existing code, tests and documentation. Add only missing memory responsibilities: current state, consequential decisions and rationale, meaningful checkpoints, optional handoff. One agent may plan, implement and debug. Checkpoint before clearing context or moving to a compatible agent; verify committed state and account for local-only or uncommitted work.
+
+## B — Separate planning and coding environments
+
+Add shared approved plans, specifications or tickets when useful. Coding agent retrieves and reviews them against current code and scope; report conflicts before implementing. Both environments can resume independently. Formal sprints are optional.
+
+## C — Governed multi-role development
+
+The following illustrative structure is an advanced option, not a required default. Add differentiated roles, review evidence and release gates only where warranted.
+
 ```text
 development-project/
   HANDOFF.md (optional)
