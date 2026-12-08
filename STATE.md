@@ -10,3 +10,6 @@ Reference drafts: templates/core/, templates/research-project/, templates/develo
 Prompt drafts: prompts/ (INITIALIZE, ADAPT, CHECKPOINT, HANDOFF, RESUME, VERIFY). Evergreen onboarding is not required for routine resumption.
 Blueprint: docs/v0.1_SPM_Documentation_Blueprint.md (historical filename; controlling GPM amendment).
 Limits: no private source import, credentials, unreviewed history, reliability claims or main promotion. License and acceptance tests pending.
+
+## 2026-12-08 observational walkthrough
+Author approved observational RUN-001 walkthrough for companion development. All 12 historical user inputs included; private chat links excluded; assistant outcomes labeled summaries. Observation precedes optional adoption; project state is curated, chats are working surfaces. No release/main promotion or fixture changes. Next RUN-002 observational draft, then lightweight adoption guide.

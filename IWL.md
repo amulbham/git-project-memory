@@ -24,3 +24,6 @@ Scope: consequential decisions in the GPM companion project. Historical entries 
 | GPM-018 | 2026-12-06 | Close RUN-002 participant experiment and proceed to evidence archival and publication synthesis | Owner approved stopping at intended three-provider sequence; preserve qualified evidence before editorial integration | Accepted; practical demonstration supported, formal acceptance incomplete | checkpoints/2026-12-06-run-002-final.md; tests/results/RUN-002/RESULT.md |
 
 Append consequential decisions with stable IDs, rationale, status and references. Preserve explicit supersession links. Approval of direction does not establish factual verification or grant unrelated execution authority. No private source material imported.
+
+## 2026-12-08 observational walkthrough
+Author approved observational RUN-001 walkthrough for companion development. All 12 historical user inputs included; private chat links excluded; assistant outcomes labeled summaries. Observation precedes optional adoption; project state is curated, chats are working surfaces. No release/main promotion or fixture changes. Next RUN-002 observational draft, then lightweight adoption guide.
