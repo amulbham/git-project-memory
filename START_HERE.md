@@ -14,3 +14,6 @@ Contributors: read [STATE](STATE.md) and [HANDOFF](HANDOFF.md), confirm ref and 
 Test: [Run acceptance tests](tests/RUN_TESTS.md). Optional [acceptance worked example](examples/acceptance-demonstration/README.md) is available as a curated teaching draft.
 
 First demonstration evidence: [RUN-001](tests/results/RUN-001/RESULT.md). [Worked example](examples/acceptance-demonstration/README.md) is available; real article example remains planned.
+
+## Reader adoption — 2026-12-08
+New users: [Getting started](GETTING_STARTED.md). Observe [RUN-001](examples/acceptance-demonstration/WALKTHROUGH.md) and [RUN-002](examples/cross-provider-demonstration/WALKTHROUGH.md) optionally; neither reproduction is required. Both observational walkthroughs are now available.

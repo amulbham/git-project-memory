@@ -12,3 +12,6 @@ Author approved observational RUN-001 walkthrough for companion development. All
 
 ## 2026-12-08 RUN-002 observational walkthrough
 Author approved RUN-002 observational companion transfer, including historical fixture identifiers in eight prompt blocks. Private chat links excluded; Claude later instructions summarized. RUN-001 and RUN-002 observational walkthroughs now on development. Next lightweight adoption guide. No main promotion or fixture changes.
+
+## Reader adoption — 2026-12-08
+Author approved lightweight reader adoption guide; GETTING_STARTED.md available on development. Four reusable prompts and generated resume; compatible access, proportional architecture, review and authority boundaries retained. Release ref reconciliation pending. Next annotated research and website Planner case studies. No main promotion.
