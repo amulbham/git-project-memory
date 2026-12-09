@@ -22,9 +22,8 @@ gpm-test-lab/
 STATE routes current work; IWL preserves decisions and rationale; HANDOFF defines local recovery and authority; GUIDE is the living deliverable; checkpoints preserve milestone context; Git retains versions. No extra branches or duplicate working assets were needed for this small standalone project.
 
 ## What this illustrates
-Initialize once, work, checkpoint, handoff, resume, continue, verify. Three sessions were reported by the owner; both successor recovery responses and committed artifact evolution were reviewed. The final handoff supplied a project address and recovery contract, not the substantive answers. The example illustrates architectural economy and continuity by reference, not universal reliability or empirical shade assessment. Full session traces, memory isolation and separate rollback remain unverified. This is distinct from the planned real article example.
+Initialize once, work, checkpoint, handoff, resume, continue, verify. Three sessions were reported by the owner; both successor recovery responses and committed artifact evolution were reviewed. The final handoff supplied a project address and recovery contract, not the substantive answers. The example illustrates architectural economy and continuity by reference, not universal reliability or empirical shade assessment. Full session traces, memory isolation and separate rollback remain unverified. See the separate [research case study](../../templates/research-project/CASE_STUDY.md).
 
 The small layout is sufficient for this project's memory responsibilities; larger projects may distribute those responsibilities across different assets. Standardize responsibilities, not project complexity.
 
-## 2026-12-08 observational walkthrough
-Author approved observational RUN-001 walkthrough for companion development. All 12 historical user inputs included; private chat links excluded; assistant outcomes labeled summaries. Observation precedes optional adoption; project state is curated, chats are working surfaces. No release/main promotion or fixture changes. Next RUN-002 observational draft, then lightweight adoption guide.
+The walkthrough includes all 12 retained historical user inputs; assistant outcomes are labeled summaries. Private chat links are excluded.

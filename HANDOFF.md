@@ -24,3 +24,6 @@ Research reference clarified proportional essay/paper/program adoption; developm
 
 ## Public case studies — 2026-12-09
 Owner approved public case-study disclosure boundary and transfer. Both reader-facing case summaries linked to existing reference architectures and adoption prompts. Private source records excluded; actual observations distinguished from proposed adoption patterns. Next navigation and consistency review, article distillation and release preparation. No main promotion.
+
+## Navigation review — 2026-12-09
+Reader navigation review: root README and START_HERE simplified, RUN-001 stale next steps removed. Release ref, full link audit and formal acceptance remain pending. No main promotion.
