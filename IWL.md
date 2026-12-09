@@ -36,3 +36,6 @@ Author approved lightweight reader adoption guide; GETTING_STARTED.md available 
 
 ## Progressive development adoption — 2026-12-08
 Author approved progressive development adoption: A single coding agent across replaceable sessions is primary; B separate planning and coding environments share approved artifacts; C governed multi-role website workflow is advanced optional reference. A/B are proposed patterns, not additional completed experiments. Checkpoint and verify retained state before clearing context or switching; account for uncommitted/local-only work and access. No implied merge, push or release authority.
+
+## Reference adoption — 2026-12-09
+Research reference clarified proportional essay/paper/program adoption; development A/B/C retained. Both reference-specific ADOPT.md prompts added; general operating cycle unchanged. START_HERE stale planned demonstration statements reconciled. Actual case studies still pending disclosure approval; no private records transferred.

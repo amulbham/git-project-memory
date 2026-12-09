@@ -1,6 +1,8 @@
 # Research project reference
 Annotated reference, not a populated historical example. Adapt the core templates in ../core/ to the project. All placeholders are synthetic.
 
+Start with the living text and missing core memory responsibilities. A single essay may need only concise state, decisions and milestone checkpoints. Add a separate outline, through-line, glossary, evidence or figure records when their independent responsibilities justify them. A research program may add cross-project navigation; do not impose it on one paper. The following is illustrative, not mandatory.
+
 ```text
 research-project/
   STATE.md
@@ -24,3 +26,5 @@ The purpose-dependent assets are not universal GPM requirements. Through-line co
 Resume by resolving ref, STATE, relevant IWL and selected artifacts. Work by developing and evaluating claims, seeking author alignment. Record accepted decisions at authorized boundaries; checkpoint meaningful milestones. Keep one living outline and manuscript unless coexistence is justified. Approval of editorial direction is not evidence validation or publication permission.
 
 See ASSET_MAP.md and WORKFLOW.md. Instantiate core records using ../core/ rather than maintaining duplicate template definitions.
+
+[Reference-specific adoption prompt](ADOPT.md).

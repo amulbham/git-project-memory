@@ -10,3 +10,5 @@ Illustrative paths; adapt to purpose.
 | releases/ | Published or independently retained editions | Optional separate artifacts |
 | evidence register | Claims, sources and verification gaps | Optional living record |
 STATE and IWL link authoritative paths and relevant decisions. Git preserves ordinary revisions. No fabricated sources or claims.
+
+For a small essay, combine responsibilities where clear; add separate assets only when independently useful. Program navigation is optional and does not replace local authority.

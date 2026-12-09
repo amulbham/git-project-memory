@@ -66,3 +66,7 @@ The project is the unit of continuity. The chat is a working surface. Preserve r
 ## Coding projects
 
 Start with [the development reference](templates/development-project/README.md): one coding agent across sessions, optional separate planning and coding environments, or advanced governed roles. Use the same initialization, checkpoint and handoff prompts. Before clearing context, verify retained state and account for uncommitted/local-only work. A checkpoint does not authorize deployment or unrelated changes.
+
+## Reference-guided adoption
+
+Optional tailored initialization prompts: [research and writing](templates/research-project/ADOPT.md), [software development](templates/development-project/ADOPT.md). Use one instead of the general initialization prompt, then follow steps 2–4 unchanged.
