@@ -21,3 +21,6 @@ Author approved progressive development adoption: A single coding agent across r
 
 ## Reference adoption — 2026-12-09
 Research reference clarified proportional essay/paper/program adoption; development A/B/C retained. Both reference-specific ADOPT.md prompts added; general operating cycle unchanged. START_HERE stale planned demonstration statements reconciled. Actual case studies still pending disclosure approval; no private records transferred.
+
+## Public case studies — 2026-12-09
+Owner approved public case-study disclosure boundary and transfer. Both reader-facing case summaries linked to existing reference architectures and adoption prompts. Private source records excluded; actual observations distinguished from proposed adoption patterns. Next navigation and consistency review, article distillation and release preparation. No main promotion.

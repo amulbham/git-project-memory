@@ -70,3 +70,8 @@ Start with [the development reference](templates/development-project/README.md):
 ## Reference-guided adoption
 
 Optional tailored initialization prompts: [research and writing](templates/research-project/ADOPT.md), [software development](templates/development-project/ADOPT.md). Use one instead of the general initialization prompt, then follow steps 2–4 unchanged.
+
+## Real-project case studies
+
+- [Research paper development](templates/research-project/CASE_STUDY.md)
+- [Coding continuity and website Planner](templates/development-project/CASE_STUDY.md)

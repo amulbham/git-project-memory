@@ -28,3 +28,5 @@ Resume by resolving ref, STATE, relevant IWL and selected artifacts. Work by dev
 See ASSET_MAP.md and WORKFLOW.md. Instantiate core records using ../core/ rather than maintaining duplicate template definitions.
 
 [Reference-specific adoption prompt](ADOPT.md).
+
+[Annotated real-project case study](CASE_STUDY.md).

@@ -37,3 +37,5 @@ Purpose-specific assets include roadmap, tickets, specifications, code, tests an
 Resume from correct refs and current records, verify external execution/deployment evidence when relevant, propose next action. Work within approved scope. Checkpoint decisions and verified outcomes, not merely claimed completion. See ASSET_MAP.md and WORKFLOW.md.
 
 [Reference-specific adoption prompt](ADOPT.md).
+
+[Annotated real-project case study](CASE_STUDY.md).

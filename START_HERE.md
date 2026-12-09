@@ -13,9 +13,14 @@ Contributors: read [STATE](STATE.md) and [HANDOFF](HANDOFF.md), confirm ref and 
 
 Test: [Run acceptance tests](tests/RUN_TESTS.md). Optional [acceptance worked example](examples/acceptance-demonstration/README.md) is available with an observational walkthrough.
 
-First demonstration evidence: [RUN-001](tests/results/RUN-001/RESULT.md). [Worked example](examples/acceptance-demonstration/README.md) is available; annotated real-project cases await disclosure review.
+First demonstration evidence: [RUN-001](tests/results/RUN-001/RESULT.md). [Worked example](examples/acceptance-demonstration/README.md) is available; annotated real-project cases are available.
 
 ## Reader adoption — 2026-12-08
 New users: [Getting started](GETTING_STARTED.md). Observe [RUN-001](examples/acceptance-demonstration/WALKTHROUGH.md) and [RUN-002](examples/cross-provider-demonstration/WALKTHROUGH.md) optionally; neither reproduction is required. Both observational walkthroughs are now available.
 
 Reference-guided initialization: [research](templates/research-project/ADOPT.md) or [development](templates/development-project/ADOPT.md).
+
+## Real-project case studies
+
+- [Research paper development](templates/research-project/CASE_STUDY.md)
+- [Coding continuity and website Planner](templates/development-project/CASE_STUDY.md)
