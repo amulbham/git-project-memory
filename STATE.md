@@ -31,3 +31,7 @@ Owner approved public case-study disclosure boundary and transfer. Both reader-f
 
 ## Navigation review — 2026-12-09
 Reader navigation review: root README and START_HERE simplified, RUN-001 stale next steps removed. Release ref, full link audit and formal acceptance remain pending. No main promotion.
+
+## Reader adoption — 2026-12-18
+
+GPM-A01–A07 add GitHub setup, read-only connection checks, project organization, non-Git alternatives and a shared recovery exercise. README, START_HERE, GETTING_STARTED and the two ADOPT prompts route to these paths. Development remains the review reference. Select and validate the publication reference before release. Formal acceptance and hands-on reader testing remain separate.

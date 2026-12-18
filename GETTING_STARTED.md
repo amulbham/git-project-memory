@@ -1,6 +1,18 @@
 # Adopt GPM for your own project
 
-Approved reader guide for the development methodology. Observe RUN-001 and RUN-002 first if useful; reproducing either fixture is not required. Prerequisites: a Git repository you control, an assistant with compatible repository read/write access, and permission to share the relevant project material. Basic Git familiarity helps. For existing repositories preserve existing conventions and files; inspect before adapting. The methodology development ref is a review draft; replace with intended released ref at publication.
+Choose one small, non-sensitive project. You need an objective, any constraints and permission to share the work. The Git path assumes basic familiarity with repositories, branches and commits.
+
+| Where are you starting? | First action |
+|---|---|
+| New to GitHub or unsure about access | [Create a practice repository and test the connection](GITHUB_BASICS.md) |
+| No Git access | [Use Markdown, a shared document or Asana](WITHOUT_GIT.md) |
+| Existing repository | Use the proposal below on the correct branch and folder. Preserve current work and conventions. |
+| Paper or software project | Substitute the [writing](templates/research-project/ADOPT.md) or [development](templates/development-project/ADOPT.md) prompt for step 1. |
+| Already set up | [Test your first handoff](FIRST_HANDOFF.md) |
+
+Use only the prompts that fit your access. If the assistant cannot open the methodology, supply the relevant guide and templates yourself. If it cannot write, use the manual option in step 2 and save later checkpoints yourself.
+
+Development draft. The links in prompts refer to the methodology under review. Use your own project as the target.
 
 ## 1. Initialize
 
@@ -13,6 +25,7 @@ https://github.com/amulbham/git-project-memory/tree/development
 Target repository: [your repository]
 
 Target branch: [your branch]
+Project folder: [path or repository root]
 
 Project objective: [describe what you want to accomplish]
 
@@ -31,6 +44,10 @@ Review the recommendation: where current work lives, how decisions and rationale
 
 ## 2. Approve initialization
 
+**Manual option** — “Prepare the proposed file contents for my review. Do not change the repository.” Review and save the agreed files, then copy the commit link. Skip the write prompt below.
+
+**With authorized write access**
+
 ```text
 Approved. Initialize the project using the agreed architecture and operating conventions. Commit the authorized files and verify the resulting state.
 ```
@@ -40,7 +57,7 @@ Review the resulting files and verification report. For existing projects approv
 ## 3. Checkpoint meaningful progress
 
 ```text
-Let's checkpoint.
+Let's checkpoint. Follow the agreed scope. If you cannot save changes, give me the proposed updates to review and save.
 ```
 
 Use at meaningful milestones, before leaving a substantial work session, or when consequential decisions need preservation. The assistant reconciles authorized assets, decisions/rationale and current state under local conventions. Review the report, gaps and committed ref. A checkpoint is not blanket permission to merge, release or perform unrelated work.
@@ -52,6 +69,8 @@ Prepare a handoff and give me the prompt for a new chat.
 ```
 
 Review the handoff and paste its generated resume prompt into a compatible new conversation. The successor retrieves project records, checks the ref, reports current state and gaps before consequential work. Review recovery and authorize the next task. Routine resume does not require rereading evergreen methodology. If access is missing or state conflicts, resolve that before proceeding.
+
+[Check the new conversation against your own decisions](FIRST_HANDOFF.md) before continuing.
 
 ## What you are maintaining
 

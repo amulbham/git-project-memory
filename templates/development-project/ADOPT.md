@@ -1,6 +1,6 @@
 # Adopt the software development reference
 
-Reusable prompt, not a historical experiment input. Replace development ref with intended release at publication. Follow GETTING_STARTED.md for subsequent approval, checkpoint and handoff.
+Development draft. [Check repository access](../../GITHUB_BASICS.md) first. Use this proposal in place of step 1 in [Getting started](../../GETTING_STARTED.md), then follow steps 2–4 using the manual option if needed. [Check recovery](../../FIRST_HANDOFF.md) before resuming work.
 
 ```text
 I want to adopt Git Project Memory (GPM) for a software development project.
@@ -8,6 +8,7 @@ I want to adopt Git Project Memory (GPM) for a software development project.
 Methodology: https://github.com/amulbham/git-project-memory/tree/development
 Target repository: [your repository]
 Target branch: [your branch]
+Project folder: [path or repository root]
 Project objective: [your objective]
 Project constraints: [your constraints]
 Reference architecture: templates/development-project/

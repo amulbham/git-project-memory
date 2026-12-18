@@ -2,6 +2,8 @@
 
 Development branch; methodology under review.
 
+**[Start here](GETTING_STARTED.md)** · [New to GitHub?](GITHUB_BASICS.md) · [Try it without Git](WITHOUT_GIT.md) · [Test a handoff](FIRST_HANDOFF.md)
+
 ## Learn
 
 [SPS](evergreen/SPS.md) · [GPM](evergreen/GPM.md) · [Architecture](evergreen/ARCHITECTURE.md) · [Operating cycle](evergreen/OPERATING_CYCLE.md) · [Initialization](evergreen/INITIALIZATION.md). Five foundation review drafts; IWL responsibility and event-driven cadence approved.
