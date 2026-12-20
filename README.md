@@ -4,7 +4,25 @@ Maintain the project, not the conversation. GPM is a Git-backed architecture and
 
 **Development draft — not a released reference.**
 
-**[Start here](GETTING_STARTED.md)** · [New to GitHub?](GITHUB_BASICS.md) · [Try it without Git](WITHOUT_GIT.md) · [Test a handoff](FIRST_HANDOFF.md)
+## Try it
+
+Copy this into the chat where you’re already working. If you’re starting fresh, describe your project in a sentence. You can try a handoff without Git.
+
+```text
+Help me pick up my work in a new chat without starting over.
+Use this guide and walk me through one step at a time:
+https://github.com/amulbham/git-project-memory/blob/development/START.md
+
+If you can’t open it, say so. Ask what I’m working on and
+help me prepare a short note I can save and a prompt for
+my next chat. Don’t change any files without my approval.
+```
+
+The [guided start](START.md) adapts to the tools you have. If the assistant can’t open the guide, it can still draft a note for you to save. Already have a handoff? Use it directly in a fresh chat.
+
+## Explore on your own
+
+- [Written setup guide](GETTING_STARTED.md) · [GitHub basics](GITHUB_BASICS.md) · [Without Git](WITHOUT_GIT.md) · [Test a handoff](FIRST_HANDOFF.md)
 
 - [Understand the methodology](START_HERE.md)
 - [See it working: Route Shade Guide](examples/acceptance-demonstration/WALKTHROUGH.md) and [Community Garden Guide](examples/cross-provider-demonstration/WALKTHROUGH.md)

@@ -1,5 +1,7 @@
 # Your first GitHub project
 
+[Start with one prompt](README.md#try-it) if you’d like the assistant to guide you.
+
 You can do this in a browser. Start with one non-sensitive outline, a GitHub account and an assistant you’re allowed to use for this work. Prefer to try the idea first? [Use a document or an Asana task](WITHOUT_GIT.md).
 
 ## 1. Choose a home for the work

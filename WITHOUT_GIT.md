@@ -1,5 +1,7 @@
 # Try project continuity without Git
 
+[Start with one prompt](README.md#try-it) if you’d like the assistant to guide you.
+
 Choose one small piece of work you can share. A document or an [Asana task](https://asana.com/apps/chatgpt) can hold Shared Project State. Git Project Memory is the Git-backed implementation. This exercise uses the same recovery principle.
 
 ## Keep one current account and a short history

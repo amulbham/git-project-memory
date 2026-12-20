@@ -1,5 +1,7 @@
 # Try one change of conversation
 
+[Start with one prompt](README.md#try-it) if you’d like the assistant to guide you.
+
 Use a project you know well enough to judge the answer. Allow a new assistant to read only material you can share. Start with [GitHub](GITHUB_BASICS.md) or [a document or task](WITHOUT_GIT.md).
 
 ## First conversation

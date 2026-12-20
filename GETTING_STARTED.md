@@ -1,5 +1,7 @@
 # Adopt GPM for your own project
 
+[Start with one prompt](README.md#try-it) if you’d like the assistant to guide you. Already using GPM? Resume with your project’s handoff. The steps below are for readers who want to set up their own project.
+
 Choose one small, non-sensitive project. You need an objective, any constraints and permission to share the work. The Git path assumes basic familiarity with repositories, branches and commits.
 
 | Where are you starting? | First action |
@@ -88,7 +90,7 @@ Start with [the development reference](templates/development-project/README.md):
 
 ## Reference-guided adoption
 
-Optional tailored initialization prompts: [research and writing](templates/research-project/ADOPT.md), [software development](templates/development-project/ADOPT.md). Use one instead of the general initialization prompt, then follow steps 2–4 unchanged.
+Optional tailored initialization prompts: [research and writing](templates/research-project/ADOPT.md), [software development](templates/development-project/ADOPT.md). Use one instead of the general initialization prompt, then follow steps 2–4 using the manual option if needed.
 
 ## Real-project case studies
 

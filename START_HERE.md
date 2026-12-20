@@ -1,8 +1,10 @@
-# Start here
+# Methodology and reference guides
 
 Development branch; methodology under review.
 
-**[Start here](GETTING_STARTED.md)** · [New to GitHub?](GITHUB_BASICS.md) · [Try it without Git](WITHOUT_GIT.md) · [Test a handoff](FIRST_HANDOFF.md)
+[Start with one prompt](README.md#try-it) if you’d like the assistant to guide you.
+
+**[Written setup](GETTING_STARTED.md)** · [New to GitHub?](GITHUB_BASICS.md) · [Try it without Git](WITHOUT_GIT.md) · [Test a handoff](FIRST_HANDOFF.md)
 
 ## Learn
 

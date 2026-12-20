@@ -35,3 +35,9 @@ Reader navigation review: root README and START_HERE simplified, RUN-001 stale n
 ## Reader adoption — 2026-12-18
 
 GPM-A01–A07 add GitHub setup, read-only connection checks, project organization, non-Git alternatives and a shared recovery exercise. README, START_HERE, GETTING_STARTED and the two ADOPT prompts route to these paths. Development remains the review reference. Select and validate the publication reference before release. Formal acceptance and hands-on reader testing remain separate.
+
+## Guided start — Pass C
+
+Use [one starter prompt](README.md#try-it) and [START.md](START.md) for guided onboarding. START_HERE remains the human reference index. Existing projects resume from local records. Preserve a manual path when the reader cannot reach Git or the guide. Specialist prompts remain directly accessible.
+
+The goal is to reduce decisions before a reader sees a useful result. The procedure asks about the work first and adapts to the available records and capabilities. Seven written paths checked for coverage. Live newcomer testing and formal acceptance remain open. Include the starter URL in the release reference sweep.
