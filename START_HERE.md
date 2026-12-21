@@ -24,4 +24,4 @@ Read [STATE](STATE.md) and [HANDOFF](HANDOFF.md), confirm ref and current gate. 
 
 ## Validation
 
-[Acceptance tests](tests/RUN_TESTS.md) · [RUN-001 evidence](tests/results/RUN-001/RESULT.md) · [RUN-002 evidence](tests/results/RUN-002/RESULT.md). Observational evidence is bounded; formal acceptance remains incomplete.
+[Acceptance tests](tests/RUN_TESTS.md) · [Guided-start C2 test plan](tests/GUIDED_START_TEST_PROTOCOL.md) · [RUN-001 evidence](tests/results/RUN-001/RESULT.md) · [RUN-002 evidence](tests/results/RUN-002/RESULT.md). Observational evidence is bounded; formal acceptance remains incomplete.

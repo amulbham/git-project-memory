@@ -13,9 +13,12 @@ Help me pick up my work in a new chat without starting over.
 Use this guide and walk me through one step at a time:
 https://github.com/amulbham/git-project-memory/blob/development/START.md
 
-If you can’t open it, say so. Ask what I’m working on and
-help me prepare a short note I can save and a prompt for
-my next chat. Don’t change any files without my approval.
+If you can’t open it, say so. Ask what I’m working on.
+Help me draft a note I can save: goal, current work,
+decisions and reasons, rejected choices, open questions,
+and next agreed step. Mark unknowns. Give me a prompt
+for a new chat using the saved note. Don’t change any
+files without my approval.
 ```
 
 The [guided start](START.md) adapts to the tools you have. If the assistant can’t open the guide, it can still draft a note for you to save. Already have a handoff? Use it directly in a fresh chat.

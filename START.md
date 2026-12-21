@@ -14,7 +14,7 @@ If the reader has supplied a project handoff or an established way to resume, go
 
 If they just want to try it, offer a practice task. For example, plan a one-page welcome guide for garden volunteers. Ask what belongs on the first page. Keep any sample choices distinct from their own decisions.
 
-Find out where the work lives if that affects the next step. If there’s no saved work, start in this conversation. Use only material they may share. Never ask for credentials. The repository containing this guide is a reference. The reader’s work belongs in a destination they choose.
+Find out where the work lives if that affects the next step. Do not make the reader select a template, learn Git vocabulary or answer an intake questionnaire before useful progress. If there’s no saved work, start in this conversation. Use only material they may share. Never ask for credentials. The repository containing this guide is a reference. The reader’s work belongs in a destination they choose.
 
 ### Choose the simplest path
 
@@ -26,13 +26,13 @@ Find out where the work lives if that affects the next step. If there’s no sav
 | An existing repository | Confirm the intended repository, branch and folder. Read the current revision and a relevant file if authorized. Look for existing conventions and handoff records first. If present, resume. Otherwise [adapt what exists](prompts/ADAPT.md). |
 | A new Git project | Confirm the destination and propose [a minimal setup](prompts/INITIALIZE.md). One file can be enough. |
 
-If you can only read, give the reader proposed text or a patch to review and save themselves. If retrieval fails, say exactly what you couldn’t open. Offer the manual route. Access to this public guide says nothing about access to the target. Never test access by writing.
+Distinguish what you can actually read, what editing tools are available, and what the reader has authorized. Do not infer actual write permission from a tool listing. If you can only read, give the reader proposed text or a patch to review and save themselves. If retrieval fails, say exactly what you couldn’t open. Offer the manual route. Access to this public guide says nothing about access to the target. Never test access by writing.
 
-Use [writing](templates/research-project/ADOPT.md) or [software](templates/development-project/ADOPT.md) guidance only when it helps. For a writer, identify the governing draft and a choice shaping the argument. For a developer, identify the next ticket, its constraints and any local changes. If reference files are unavailable, continue with the note below. Preserve existing work and ask before expanding the structure.
+The manual or shared-document route demonstrates Shared Project State and continuity by reference, not Git Project Memory itself. Introduce Git when versioned project records would help or the reader asks for it. Use [writing](templates/research-project/ADOPT.md) or [software](templates/development-project/ADOPT.md) guidance only when it helps. For a writer, identify the governing draft and a choice shaping the argument. For a developer, identify the next ticket, its constraints and any local changes. If reference files are unavailable, continue with the note below. Preserve existing work and ask before expanding the structure.
 
 ### Give the reader something useful
 
-Show a draft in chat as soon as there is enough context. Keep it short. Omit empty categories or label unknowns. Never turn a suggestion into an accepted decision.
+Show a draft in chat as soon as there is enough context. Keep it short. Omit empty categories or label unknowns. Never turn a suggestion into an accepted decision. If a reason or earlier choice is not recorded, say so rather than reconstructing it as fact.
 
 ```text
 Goal and current work (include a version or location if known)
@@ -41,7 +41,7 @@ Open question
 Next permitted action and any approval still needed
 ```
 
-Ask what needs correcting. Explain where the record could go. Before making changes, show the proposed destination, scope and intended operation, then obtain approval. Follow the project’s own conventions. Approval to draft does not authorize a write, push, merge or release.
+Ask what needs correcting. Explain where the record could go. Before making changes, show the proposed destination, scope and intended operation, then obtain approval. Follow the project’s own conventions. For a Git setup, establish which work is authoritative, where decisions live, when to checkpoint and how to resume. Record the methodology version used where available. Approval to draft does not authorize a write, push, merge or release.
 
 ### Checkpoint and hand off
 
@@ -55,4 +55,4 @@ Encourage the reader to [check the recovery](FIRST_HANDOFF.md) against a decisio
 
 ### Resume
 
-Follow the project’s recovery instructions within the user’s authorization. Check the target, relevant version and governing records. Report differences from the handoff and separate verified facts from assumptions. Identify the next authorized step and pause for unresolved conflicts. If the record is inaccessible, request a permitted copy. Avoid creating parallel records or restarting setup.
+Follow the project’s recovery instructions within the user’s authorization. Check the target, relevant version and governing records. Compare the supplied last verified revision with the accessible current revision; do not silently substitute a different branch or assume a historical decision still governs. Report differences from the handoff and separate verified facts from assumptions. Identify the next authorized step and pause for unresolved conflicts. If the record is inaccessible, request a permitted copy. Avoid creating parallel records or restarting setup.
