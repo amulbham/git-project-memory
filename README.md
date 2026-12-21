@@ -17,9 +17,12 @@ https://raw.githubusercontent.com/amulbham/git-project-memory/test-reader-boot-v
 If that link fails, try:
 https://github.com/amulbham/git-project-memory/blob/test-reader-boot-v0.1/START.md
 
-If you can't open either, say so, then ask what I'm working on
-and help me draft a short note and a prompt for my next chat.
-Don't change any files without my approval.
+If you can't open either, say so. Ask what I'm working on.
+Help me draft a note I can save: goal, current work,
+decisions and reasons, rejected choices, open questions,
+and next agreed step. Mark unknowns. Give me a prompt
+for a new chat using the saved note. Don't change any
+files without my approval.
 ```
 
 The [guided start](START.md) adapts to the tools you have. No project yet? Say "just show me" and it walks you through [a ready-made sample](demo/README.md). If the assistant can’t open the guide, it can still draft a note for you to save. Already have a handoff? Use it directly in a fresh chat.

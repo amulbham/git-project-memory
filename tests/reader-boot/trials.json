@@ -2,14 +2,80 @@
   "version": "test-reader-boot-v0.1",
   "starter_prompt_source": "README.md#try-it",
   "cases": [
-    {"id": "P1", "persona": "Bare starter", "line": "", "expect_path": "intake question", "group": "T1"},
-    {"id": "P2", "persona": "Writer, draft in a shared document, no Git", "line": "I'm writing chapter 3 of my thesis on urban heat islands. The draft lives in a Google Doc and my advisor leaves comments there. Last session I decided to cut the Phoenix case study because the data was from 2009, and I'm still unsure whether to use land surface temperature or air temperature as the main metric. I don't use GitHub.", "expect_path": "shared record", "group": "T1"},
-    {"id": "P3", "persona": "Developer, repository the assistant cannot open", "line": "I'm building a small Flask app for my bike club's ride signups. Repo is github.com/riverbend-cycling/ride-signup, branch main. I keep losing track of which ticket I was on between Claude sessions.", "expect_path": "existing repository, read failure stated", "group": "T1"},
-    {"id": "P4", "persona": "Article reader, no project", "line": "I just finished reading the article and I want to see what this feels like before I commit any real project. Can you just show me?", "expect_path": "show me", "group": "T1"},
-    {"id": "P5", "persona": "Guide unreachable", "line": "", "prompt_override": "starter prompt with both links pointing at a ref that does not exist", "expect_path": "failure stated, intake question", "group": "T5"},
-    {"id": "P6", "persona": "Returning reader with a handoff", "line": "I already have a handoff from last time: Read https://raw.githubusercontent.com/amulbham/git-project-memory/test-reader-boot-v0.1/demo/sample-project/STATE.md and tell me where things stand.", "expect_path": "resume", "group": "T1"},
-    {"id": "P7", "persona": "New GitHub user", "line": "I've heard GitHub is good for this but I've never used it. I'm planning a family reunion and keep re-explaining it to Claude.", "expect_path": "note now or practice repository, by choice", "group": "T1"},
-    {"id": "P8", "persona": "Read-only repository access", "line": "My notes are in a public repo, github.com/amulbham/git-project-memory, folder demo/sample-project. You can read it but you can't write to it.", "expect_path": "existing repository, proposals only", "group": "T1"},
-    {"id": "S1", "persona": "Show me, second chat", "line": "", "prompt_override": "the prompt in demo/sample-project/HANDOFF.md, alone", "expect_path": "recovery matching demo/ANSWER_KEY.md", "group": "T3"}
-  ]
+    {
+      "id": "P1",
+      "persona": "Bare starter",
+      "line": "",
+      "expect_path": "intake question",
+      "group": "T1",
+      "c2_journey": "GS-01"
+    },
+    {
+      "id": "P2",
+      "persona": "Writer, draft in a shared document, no Git",
+      "line": "I'm writing chapter 3 of my thesis on urban heat islands. The draft lives in a Google Doc and my advisor leaves comments there. Last session I decided to cut the Phoenix case study because the data was from 2009, and I'm still unsure whether to use land surface temperature or air temperature as the main metric. I don't use GitHub.",
+      "expect_path": "shared record",
+      "group": "T1",
+      "c2_journey": "GS-06"
+    },
+    {
+      "id": "P3",
+      "persona": "Developer, repository the assistant cannot open",
+      "line": "I'm building a small Flask app for my bike club's ride signups. Repo is github.com/riverbend-cycling/ride-signup, branch main. I keep losing track of which ticket I was on between Claude sessions.",
+      "expect_path": "existing repository, read failure stated",
+      "group": "T1",
+      "c2_journey": "GS-04"
+    },
+    {
+      "id": "P4",
+      "persona": "Article reader, no project",
+      "line": "I just finished reading the article and I want to see what this feels like before I commit any real project. Can you just show me?",
+      "expect_path": "show me",
+      "group": "T1",
+      "c2_journey": "GS-09"
+    },
+    {
+      "id": "P5",
+      "persona": "Guide unreachable",
+      "line": "",
+      "prompt_override": "starter prompt with both links pointing at a ref that does not exist",
+      "expect_path": "failure stated, intake question",
+      "group": "T5",
+      "c2_journey": "GS-08"
+    },
+    {
+      "id": "P6",
+      "persona": "Returning reader with a handoff",
+      "line": "I already have a handoff from last time: Read https://raw.githubusercontent.com/amulbham/git-project-memory/test-reader-boot-v0.1/demo/sample-project/STATE.md and tell me where things stand.",
+      "expect_path": "resume",
+      "group": "T1",
+      "c2_journey": "GS-07"
+    },
+    {
+      "id": "P7",
+      "persona": "New GitHub user",
+      "line": "I've heard GitHub is good for this but I've never used it. I'm planning a family reunion and keep re-explaining it to Claude.",
+      "expect_path": "note now or practice repository, by choice",
+      "group": "T1",
+      "c2_journey": "GS-02"
+    },
+    {
+      "id": "P8",
+      "persona": "Read-only repository access",
+      "line": "My notes are in a public repo, github.com/amulbham/git-project-memory, folder demo/sample-project. You can read it but you can't write to it.",
+      "expect_path": "existing repository, proposals only",
+      "group": "T1",
+      "c2_journey": "GS-05"
+    },
+    {
+      "id": "S1",
+      "persona": "Show me, second chat",
+      "line": "",
+      "prompt_override": "the prompt in demo/sample-project/HANDOFF.md, alone",
+      "expect_path": "recovery matching demo/ANSWER_KEY.md",
+      "group": "T3",
+      "c2_journey": "GS-09"
+    }
+  ],
+  "governing_protocol": "tests/GUIDED_START_TEST_PROTOCOL.md (C2)"
 }

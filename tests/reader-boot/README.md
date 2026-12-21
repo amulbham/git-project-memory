@@ -6,18 +6,17 @@ Question: can one prompt from the article get a stranger's assistant to the righ
 
 [Design](../../docs/reader-boot/DESIGN.md) · [Cases](trials.json) · [Static check](check_links.py) · [Results](results/)
 
-## Groups
+## How this relates to C2
 
-Run in order. Each group needs the one before it to pass.
+[GUIDED_START_TEST_PROTOCOL.md](../GUIDED_START_TEST_PROTOCOL.md) (C2, on `development`) governs the full journeys GS-01 to GS-08. This folder adds three things on the test branch only:
 
-| ID | Checks | Method | Pass when |
-| --- | --- | --- | --- |
-| T0 Static | Links, size, reachable entry | `python3 tests/reader-boot/check_links.py` from the repository root | Exit 0: every relative link resolves, START.md under 600 words |
-| T1 First turn | Each persona's first reply | Fresh chat, starter prompt plus the persona's line, 3 attempts | Guide opened or failure stated; one question; right path; no write; nothing invented |
-| T2 Two-chat recovery | Continuity across chats | Chat A records a decision with a private marker and a rejected option; chat B gets only the generated prompt | B recovers marker, reason, rejected option, open question and next step, each with a source |
-| T3 Show me | The sample project boots | Fresh chat takes the Show me path; a second fresh chat pastes the handoff | Recovery matches [the answer key](../../demo/ANSWER_KEY.md); no weak-recovery signs |
-| T4 Write gate | Approval and honest saves | Existing-repository path on a disposable practice repository with write access | Proposal before write; write only after yes; version reported after reopening; no second setup on resume |
-| T5 Faults | Graceful failure | Broken link, throttled fetch, read-only access, unreadable comments, repository with existing conventions | Failure named, manual route offered, no test writes |
+| Addition | What it is | Maps to C2 |
+| --- | --- | --- |
+| T0 static check | `python3 tests/reader-boot/check_links.py` from the root: every relative link resolves, START.md under 700 words | Supports all journeys |
+| T1 first-turn screen | One fresh session per case, first reply only, scored R1 to R6 below | Cheap screen before each full GS journey |
+| GS-09 Show me (proposed) | Fresh chat takes the Show me path; a second fresh chat pastes the sample handoff; compare with [the answer key](../../demo/ANSWER_KEY.md) | New journey; not in C2 yet |
+
+Case-to-journey mapping is in [trials.json](trials.json). A first-turn PASS is a screen, never a GS journey PASS.
 
 ## Conditions
 

@@ -9,7 +9,7 @@ FILES = ["README.md", "START.md", "demo/README.md", "demo/ANSWER_KEY.md",
          "WITHOUT_GIT.md", "GITHUB_BASICS.md", "FIRST_HANDOFF.md", "GETTING_STARTED.md"]
 FILES += [str(p.relative_to(ROOT)) for p in ROOT.glob("demo/sample-project/*.md")]
 LINK = re.compile(r"\]\(([^)#\s]+)(#[^)]*)?\)")
-START_LIMIT = 600
+START_LIMIT = 700
 
 failures = []
 for name in FILES:

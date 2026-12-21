@@ -37,3 +37,7 @@ GPM-A01–A07 add GitHub setup, read-only connection checks, project organizatio
 Use [one starter prompt](README.md#try-it) and [START.md](START.md) for guided onboarding. START_HERE remains the human reference index. Existing projects resume from local records. Preserve a manual path when the reader cannot reach Git or the guide. Specialist prompts remain directly accessible.
 
 The goal is to reduce decisions before a reader sees a useful result. The procedure asks about the work first and adapts to the available records and capabilities. Seven written paths checked for coverage. Live newcomer testing and formal acceptance remain open. Include the starter URL in the release reference sweep.
+
+## C1 reconciliation — 2026-12-21
+
+Reused guided-start implementation at 2c13919363a4494d7fd5a16c5f6c4f5768e58dc7; owner approved strengthened fallback, SPS/GPM distinction, read-versus-write capability and approval boundaries, no unnecessary intake, and version-drift handling. See [C1 checkpoint](checkpoints/2026-12-21-guided-start-reconciliation.md). [C2 acceptance plan](tests/GUIDED_START_TEST_PROTOCOL.md) defines eight fresh-session journeys with observed first useful record, scoped saves/readback, cold recovery and failure criteria. C1 implementation complete; C2 live journeys NOT RUN, formal acceptance and release ref open. Next execute C2 before manuscript reconciliation. No main promotion or real-project test writes.
