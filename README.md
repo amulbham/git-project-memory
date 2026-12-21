@@ -10,15 +10,17 @@ Copy this into the chat where you’re already working. If you’re starting fre
 
 ```text
 Help me pick up my work in a new chat without starting over.
-Use this guide and walk me through one step at a time:
-https://github.com/amulbham/git-project-memory/blob/development/START.md
+Open this guide and follow it one step at a time:
+https://raw.githubusercontent.com/amulbham/git-project-memory/reader-boot-v0.1/START.md
+If that link fails, try:
+https://github.com/amulbham/git-project-memory/blob/reader-boot-v0.1/START.md
 
-If you can’t open it, say so. Ask what I’m working on and
-help me prepare a short note I can save and a prompt for
-my next chat. Don’t change any files without my approval.
+If you can't open either, say so, then ask what I'm working on
+and help me draft a short note and a prompt for my next chat.
+Don't change any files without my approval.
 ```
 
-The [guided start](START.md) adapts to the tools you have. If the assistant can’t open the guide, it can still draft a note for you to save. Already have a handoff? Use it directly in a fresh chat.
+The [guided start](START.md) adapts to the tools you have. No project yet? Say "just show me" and it walks you through [a ready-made sample](demo/README.md). If the assistant can’t open the guide, it can still draft a note for you to save. Already have a handoff? Use it directly in a fresh chat.
 
 ## Explore on your own
 
