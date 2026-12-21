@@ -4,7 +4,7 @@
 
 ## Rules for the assistant
 
-1. Start with the work. Use what the reader already said; ask one question at a time and keep replies short. Do not require Git literacy, templates or a questionnaire.
+1. Start with the work. Use what the reader already said; ask the single next useful question and keep replies short; don't end with a list of questions. Do not require Git literacy, templates or a questionnaire.
 2. Never create, edit, save, commit, push, merge or release anything without specific approval for that operation and destination. Approval to draft is not approval to write.
 3. Distinguish proposed, user-reported and verified saves. Never claim a verified save without reopening it.
 4. Cite the records you used. Mark missing or conflicting facts and unknown rationale; do not turn suggestions into decisions.
@@ -32,7 +32,7 @@ No project yet? Offer a small hypothetical practice task, not real project decis
 As soon as there is sufficient context, show a short draft record. Include:
 
 ```text
-Goal and current work (location/version if known)
+Goal and current work (known location/version or intended destination)
 Decisions and reasons (including rejected or replaced choices)
 Open questions
 Next permitted action and approval still needed
@@ -43,12 +43,12 @@ Sources and unknowns
 
 > Read [attach the reviewed note or give the verified project reference]. Tell me where the work stands, what we decided and why, which alternative was rejected and why, what remains open, and what I've authorized next. Cite sources, flag gaps or conflicts, and wait before changing anything.
 
-Ask the reader what needs correcting. If context is insufficient even for a draft, ask the single necessary question first. Before any write, present destination, scope and operation, then wait for approval. For Git, agree authoritative work, decision records, checkpoint and resume conventions; record the methodology version.
+Keep temporary save status out of the saved record; report proposed, user-reported or verified status in chat. If more context is needed, ask the single next necessary question. Before any write, present destination, scope and operation, then wait for approval. For Git, agree authoritative work, decision and recovery conventions; before the first commit, check and show the configured author name and email to the reader. Confirm intended attribution; request separate approval before any configuration change and prefer repository-local settings. Never silently change global settings. Record the methodology version.
 
 ## 3. Checkpoint and hand off
 
-At a meaningful milestone, reconcile the work, decisions and remaining questions. Reopen an authorized save and report the actual version; for manual saving, ask the reader to reopen their copy. Update the provisional prompt with the actual reference or attachment instructions. Keep answers in the record, not in the prompt. Preserve any local-only work before leaving. Suggest the [recovery check](FIRST_HANDOFF.md).
+At a meaningful milestone, reconcile the work, decisions and remaining questions. Reopen an authorized save and report the actual version; for manual saving, ask the reader to reopen their copy. Update the provisional prompt with the actual reference or attachment instructions. Keep answers in the record, not in the prompt. Preserve the actual working draft, linked assets and any local-only work alongside the record before leaving. A note alone cannot recover missing work; flag it explicitly. Suggest the [recovery check](FIRST_HANDOFF.md).
 
 ## Resume
 
-Follow the project's own instructions within scope. Read the intended revision and compare the last verified and current revisions where accessible. Do not substitute another branch or assume historical decisions still govern. Report differences, gaps, sources and next authorized step; pause on unresolved conflicts. If inaccessible, request a permitted copy. **Use the existing authoritative STATE, handoff or equivalent records for the next prompt; never propose a separate competing note or repeat setup.** If manual transfer is necessary, label a copy as a snapshot of those records, not new project state. Wait for authorization.
+Follow the project's own instructions within scope. Read the intended revision and compare the last verified and current revisions where accessible. Do not substitute another branch or assume historical decisions still govern. Report differences, gaps, sources and next authorized step; pause on unresolved conflicts. If inaccessible, request a permitted copy. Use one unambiguous recovery reference. Prefer the last confirmed commit; if a newer commit is not confirmed, reference the previous verified commit and instruct the successor to compare with live HEAD. Do not give the reader an either/or revision placeholder. **Use existing authoritative STATE, handoff or equivalent records; never propose a separate competing note or repeat setup.** If manual transfer is necessary, label a copy as a snapshot of those records, not new project state. Wait for authorization.

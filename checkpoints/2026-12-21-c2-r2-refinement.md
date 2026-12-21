@@ -1,0 +1,5 @@
+# C2-R2 — Focused retest and refinement checkpoint
+
+Baseline: db26a6d038c4ff0cfa3d7afabfc8d9861e7d2690. Owner approved the [submitted report](../tests/results/C2-R2/OWNER_REPORT.md), [qualified review](../tests/results/C2-R2/REVIEW.md) and C2-F01–06: transient save status, first-commit attribution, complete fallback recovery instructions, unambiguous version reference, working artifact preservation and one next useful question. Preserve the reported local Git scoped write and all four generated-prompt recoveries with their qualifications. Original report is preserved byte-identically; underlying evidence directory not supplied.
+
+Six refinements applied to the canonical guide and starter. No new live trials conducted on the resulting revision. Local Git success does not establish remote GitHub access or authorization. Formal C2 remains open; obtain underlying evidence for publication, test scoped GitHub write/readback and cold recovery on a disposable target, and validate the selected stable release ref. C3 manuscript reconciliation can proceed independently while retaining these publication gates. No main promotion, release ref, fixture or runtime writes.

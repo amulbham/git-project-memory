@@ -22,7 +22,9 @@ decisions and reasons, rejected choices, open questions,
 and next agreed step. Mark unknowns. Include a provisional
 new-chat prompt to use after I save the note; point it to
 existing project records instead if I already have them.
-Don't change any files without my approval.
+Ask the next chat to cite the note or records, flag gaps,
+and wait before changing anything. Remind me to save the
+working draft too. Don't change any files without my approval.
 ```
 
 The [guided start](START.md) adapts to the tools you have. If the assistant can’t open the guide, it can still draft a note for you to save. Already have a handoff? Use it directly in a fresh chat.
