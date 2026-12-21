@@ -1,5 +1,7 @@
 # Git Project Memory (GPM)
 
+> **Test branch, not canonical.** `test-reader-boot-v0.1` exists to try the reader boot idea. Do not merge it or cite it. Ideas the owner keeps are carried into the working branch, `development`, by hand.
+
 Maintain the project, not the conversation. GPM is a Git-backed architecture and operating methodology for constructing and maintaining Shared Project State across AI sessions.
 
 **Development draft — not a released reference.**
@@ -11,9 +13,9 @@ Copy this into the chat where you’re already working. If you’re starting fre
 ```text
 Help me pick up my work in a new chat without starting over.
 Open this guide and follow it one step at a time:
-https://raw.githubusercontent.com/amulbham/git-project-memory/reader-boot-v0.1/START.md
+https://raw.githubusercontent.com/amulbham/git-project-memory/test-reader-boot-v0.1/START.md
 If that link fails, try:
-https://github.com/amulbham/git-project-memory/blob/reader-boot-v0.1/START.md
+https://github.com/amulbham/git-project-memory/blob/test-reader-boot-v0.1/START.md
 
 If you can't open either, say so, then ask what I'm working on
 and help me draft a short note and a prompt for my next chat.

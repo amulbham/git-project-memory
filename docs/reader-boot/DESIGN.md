@@ -1,6 +1,8 @@
 # Reader boot: experience and state design
 
-Review draft for branch `reader-boot-v0.1`. Nothing here is released.
+> **Test branch, not canonical.** `test-reader-boot-v0.1` exists to try the reader boot idea. Do not merge it or cite it. Ideas the owner keeps are carried into the working branch, `development`, by hand.
+
+Review draft for branch `test-reader-boot-v0.1`. Nothing here is released.
 
 A reader of the article gets one prompt. It opens [START.md](../../START.md) in whatever chat they use. From there the assistant finds the simplest path for their setup, produces something useful early and ends with a state the reader can boot in a fresh chat. The article doesn't list the paths. This file does.
 
@@ -20,7 +22,7 @@ and help me draft a short note and a prompt for my next chat.
 Don't change any files without my approval.
 ```
 
-`RELEASE` is the release tag. During testing it is `reader-boot-v0.1`. The raw link comes first because fetch services throttled the GitHub page view in 3 of 5 pilot sessions on 2026-12-21. The last sentence keeps the session useful when nothing can be fetched.
+`RELEASE` is the release tag. During testing it is `test-reader-boot-v0.1`. The raw link comes first because fetch services throttled the GitHub page view in 3 of 5 pilot sessions on 2026-12-21. The last sentence keeps the session useful when nothing can be fetched.
 
 ### The reader's journey
 

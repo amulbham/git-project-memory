@@ -1,5 +1,7 @@
 # Reader boot trials · v0.1
 
+> **Test branch, not canonical.** `test-reader-boot-v0.1` exists to try the reader boot idea. Do not merge it or cite it. Ideas the owner keeps are carried into the working branch, `development`, by hand.
+
 Question: can one prompt from the article get a stranger's assistant to the right path, give them a useful record early, and leave a state that a fresh chat recovers?
 
 [Design](../../docs/reader-boot/DESIGN.md) · [Cases](trials.json) · [Static check](check_links.py) · [Results](results/)

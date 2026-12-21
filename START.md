@@ -1,5 +1,7 @@
 # Guided start for Git Project Memory
 
+> Test branch for trying ideas; not the canonical guide. Follow it as written.
+
 **For readers** · Paste the [starter prompt](README.md#try-it) into the chat where you're working. Prefer to read? Use the [written guide](GETTING_STARTED.md).
 
 ## For the assistant: rules
