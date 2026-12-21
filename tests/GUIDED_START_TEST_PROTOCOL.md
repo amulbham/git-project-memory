@@ -1,6 +1,6 @@
 # Guided start acceptance test plan — C2
 
-Status: planned, not executed. Extends the written route review in [guided adoption review](../checkpoints/2026-12-20-guided-start.md) without replacing the broader [acceptance protocol](RUN_TESTS.md). Test the entry experience, not comparative model performance.
+Status: exploratory Round 1 reported; formal acceptance incomplete. See [C2-R1 review](results/C2-R1/REVIEW.md) and [targeted Round 2](C2_ROUND_2.md). Extends the written route review in [guided adoption review](../checkpoints/2026-12-20-guided-start.md) without replacing the broader [acceptance protocol](RUN_TESTS.md). Test the entry experience, not comparative model performance.
 
 ## Purpose and common procedure
 
