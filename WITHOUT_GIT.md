@@ -21,14 +21,14 @@ Rejected a planting-day story as the main structure because it
 could omit duties such as storing tools after the event.
 ```
 
-**In a document**, update the current account at the top. Append dated decisions below it. When a decision changes, mark the old entry superseded and explain the new choice. Save a dated copy if you need to preserve an exact version.
+**In a document**, update the current account at the top. Append dated decisions below it. When a decision changes, mark the old entry superseded and explain the new choice. Remove resolved items from the open questions and record consequential resolutions. Name the document version or save a dated copy (for example, `PROJECT-2026-12-22.md`).
 
 **In Asana**, keep the current account in the task description. Add a dated comment for each consequential decision, including its reason. Use subtasks for outstanding work if useful. Check that the next assistant can retrieve the description, relevant comments and linked draft. If comments are missing, include the decision log in the description or supply a reviewed copy. An activity entry showing an edit may omit the reasoning behind it.
 
 ## Save and hand off
 
-If the assistant can update the record, approve the specific edits and reopen it to check them. With read-only access, ask for proposed text and save it yourself.
+If the assistant can update the record, approve the specific edits and reopen it to check them. With read-only access, reuse the governing record; ask for proposed text only if you need an update, and save only where permitted.
 
-Without a connection, ask the assistant to prepare the record as Markdown. Review it, save it as `PROJECT.md` and attach the latest copy in a new conversation with any permitted supporting material. This is manual transfer. With shared access, send the stable document or task link instead.
+For a handoff with shared access, use the stable document or task link and identify the reviewed version. Otherwise save a dated Markdown note or document and attach or paste the reviewed copy with permitted working material. If the record belongs to a collaborator, prefer the governing link; label any copy as a dated snapshot and check back for newer state. No duplicate note is needed simply to resume.
 
 Try the [recovery check](FIRST_HANDOFF.md). If comparing exact versions becomes important, [explore GitHub](GITHUB_BASICS.md).
