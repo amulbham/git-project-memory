@@ -22,9 +22,9 @@ Ask only the next necessary question. If I have existing
 project records, inspect them first; preserve their decisions
 and approval limits. For a repository, check the branch,
 current version and any unsaved or uncommitted work.
-Otherwise, draft a note: goal, current work, decisions and
-reasons, rejected choices, open questions and next agreed
-step. Mark unknowns. Help me choose a place to save it.
+If no useful project record exists, draft a note: goal,
+current work, decisions and reasons, rejected choices,
+open questions and next agreed step. Mark unknowns. Help me choose a place to save it.
 
 Give me a draft new-chat prompt now. Save any working
 artifacts too, if they exist. Ask for approval before any
