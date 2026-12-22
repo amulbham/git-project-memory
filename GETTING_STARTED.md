@@ -6,13 +6,15 @@ Choose one small, non-sensitive project. You need an objective, any constraints 
 
 | Where are you starting? | First action |
 |---|---|
+| Starting a new project | Begin with one note and save working assets when they exist. |
+| Taking over from someone else | Read their authoritative record first; preserve its approval limits and label any personal snapshot separately. |
 | New to GitHub or unsure about access | [Create a practice repository and test the connection](GITHUB_BASICS.md) |
 | No Git access | [Use Markdown, a shared document or Asana](WITHOUT_GIT.md) |
 | Existing repository | Use the proposal below on the correct branch and folder. Preserve current work and conventions. |
 | Paper or software project | Substitute the [writing](templates/research-project/ADOPT.md) or [development](templates/development-project/ADOPT.md) prompt for step 1. |
 | Already set up | [Test your first handoff](FIRST_HANDOFF.md) |
 
-Use only the prompts that fit your access. If the assistant cannot open the methodology, supply the relevant guide and templates yourself. If it cannot write, use the manual option in step 2 and save later checkpoints yourself.
+Use only the prompts that fit your access. If the assistant cannot open the methodology, use the self-contained starter prompt or save a reviewed note with your objective, current work, decisions and reasons, rejected choices, open questions and next step. If it cannot write, use the manual option in step 2 and save later checkpoints yourself.
 
 Development draft. The links in prompts refer to the methodology under review. Use your own project as the target.
 
@@ -72,7 +74,7 @@ Prepare a handoff and give me the prompt for a new chat.
 
 Review the handoff and paste its generated resume prompt into a compatible new conversation. The successor retrieves project records, checks the ref, reports current state and gaps before consequential work. Review recovery and authorize the next task. Routine resume does not require rereading evergreen methodology. If access is missing or state conflicts, resolve that before proceeding.
 
-[Check the new conversation against your own decisions](FIRST_HANDOFF.md) before continuing.
+You're ready to switch once the record and any existing working assets are saved somewhere the next conversation can reach, you have reopened them, and the finalized handoff names the exact reference or attachment. [Check the new conversation against your own decisions](FIRST_HANDOFF.md) before continuing. If recovery misses a detail or cannot access the work, correct the record or access and check again.
 
 ## What you are maintaining
 
