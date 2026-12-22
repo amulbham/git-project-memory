@@ -1,6 +1,6 @@
 # Project state
 
-Status: development; no released reference. Latest onboarding gate: final guided onboarding wording refined; focused regressions and formal acceptance pending. See the 2026-12-22 checkpoint below.
+Status: development; no released reference. Latest onboarding gate: final guided onboarding wording refined and fallback clarified; focused regressions and formal acceptance pending. See the 2026-12-22 checkpoint below.
 Repository: amulbham/git-project-memory; branch development. Both branches public.
 Objective: public GPM methodology, two annotated templates, a curated acceptance example and planned article example, prompts and tests.
 Accepted direction: SPS substrate-independent; GPM Git-backed methodology previously called SPM. Historical Git-backed SPM references remain valid. Canonical internal SPM v0.2 unchanged.
@@ -65,3 +65,7 @@ Checkpoint: [reader activation](checkpoints/2026-12-22-reader-activation.md).
 Owner approved targeted wording refinement after reader walkthrough review: distinguish setup, routine resume/takeover and actual handoff; reuse governing records without duplicates, preserve collaborator limits, prefer reachable links or labeled dated snapshots, explain named/dated non-Git versions, reconcile resolved questions and reserve the finish line for switching. Simplify starter formatting and keep the no-link fallback and explicit approval boundaries. README, START, GETTING_STARTED, FIRST_HANDOFF and WITHOUT_GIT now agree. No new empirical result, formal acceptance, release, main promotion or fixture changes. Focused regression and remote disposable save/readback/generated-prompt cold recovery remain pending.
 
 Checkpoint: [final guided onboarding refinement](checkpoints/2026-12-22-final-guided-onboarding-refinement.md).
+
+## Final fallback clarification — 2026-12-22
+
+Owner approved the final reader-facing clarification: “You can begin without Git, even if your assistant cannot open the guide.” README wording at f026eb98add9699afd634b9ac88bee786d7799f5 distinguishes starting the guided exercise from guaranteeing its successful completion. The copyable starter and all other guidance are unchanged. See [checkpoint](checkpoints/2026-12-22-final-fallback-clarification.md). Focused regression, remote save/readback/recovery, release-reference and access verification remain pending; no release or main promotion.
