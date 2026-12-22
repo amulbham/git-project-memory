@@ -6,7 +6,7 @@ Maintain the project, not the conversation. GPM is a Git-backed architecture and
 
 ## Try it
 
-Paste this into the chat with your work, or use a fresh chat if it spans several conversations or already has its own records. Add a sentence about your project below the prompt and share any permitted notes or drafts. It works without Git or access to the guide.
+Paste this into the chat with your work, or use a fresh chat if it spans several conversations or already has its own records. Add a sentence about your project below the prompt and share any permitted notes or drafts. You can begin without Git, even if your assistant cannot open the guide.
 
 ```text
 Help me start, resume or hand off my project.
