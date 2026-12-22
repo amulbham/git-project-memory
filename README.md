@@ -6,36 +6,26 @@ Maintain the project, not the conversation. GPM is a Git-backed architecture and
 
 ## Try it
 
-If your work lives in a chat, copy this into that chat. Otherwise, open a fresh chat, describe your project and provide any records you can share. It works without Git or access to the guide.
+Paste this into the chat with your work, or use a fresh chat if it spans several conversations or already has its own records. Add a sentence about your project below the prompt and share any permitted notes or drafts. It works without Git or access to the guide.
 
 ```text
-Help me start or continue a project so I can pick it up
-in another chat without starting over.
+Help me start, resume or hand off my project.
 
 Open this guide and walk me through one step at a time:
 https://raw.githubusercontent.com/amulbham/git-project-memory/development/START.md
-If that link fails, try:
+If that fails, try:
 https://github.com/amulbham/git-project-memory/blob/development/START.md
 
-If neither opens, say so and continue with these instructions.
-Ask only the next necessary question. If I have existing
-project records, inspect them first; preserve their decisions
-and approval limits. For a repository, check the branch,
-current version and any unsaved or uncommitted work.
-If no useful project record exists, draft a note: goal,
-current work, decisions and reasons, rejected choices,
-open questions and next agreed step. Mark unknowns. Help me choose a place to save it.
+If neither opens, say so and continue below. Ask one necessary question at a time. Get my approval before saving or changing records or working files.
 
-Give me a draft new-chat prompt now. Save any working
-artifacts too, if they exist. Ask for approval before any
-file changes. Once saved, help me reopen and check the
-note and work, then finalize the prompt with the exact
-location and version (or what to attach or paste).
-Tell the new chat to cite the records, flag gaps and
-wait before changing anything. Help me test the recovery.
+Read existing project records first. Check what is current; preserve decisions and approval limits; flag gaps. For Git, check the branch, commit and uncommitted work.
+
+If no useful record exists, draft a note: goal, current work, decisions and reasons, rejected choices, open questions and next agreed step. Remove answered questions from the open list, record consequential resolutions and mark unknowns.
+
+If resuming, report the current state and next permitted step without duplicating records. If setting up, propose where to save the record. When switching, draft a new-chat prompt; help save and reopen the record and any existing work. Finalize the prompt with a reachable version (a dated document or Git commit) or exact attach/paste instructions. Ask the next chat to cite records, flag gaps and wait before changing anything. Help me check recovery.
 ```
 
-The [guided start](START.md) adapts to the tools you have. If the assistant can’t open the guide, it can still draft a note for you to save. Already have a handoff? Use it directly in a fresh chat. You are ready to try recovery when the project record, any existing working artifacts and the finalized next-chat prompt are saved somewhere the next conversation can reach. [Check your first recovery](FIRST_HANDOFF.md).
+The [guided start](START.md) adapts to the tools you have. If the assistant can’t open the guide, it can still draft a note for you to save. Already have a handoff? Use it directly in a fresh chat. Resuming existing work requires no duplicate note or new setup. When switching, reopen the saved record and any existing work, and keep the finalized prompt with a reachable link, dated copy or exact version. [Check your first recovery](FIRST_HANDOFF.md).
 
 ## Explore on your own
 
