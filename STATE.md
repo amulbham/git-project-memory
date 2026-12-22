@@ -1,6 +1,6 @@
 # Project state
 
-Status: development; no released reference. Latest onboarding gate: approved reader activation refinement implemented; complete fresh-session retesting pending. See the 2026-12-22 checkpoint below.
+Status: development; no released reference. Latest onboarding gate: final guided onboarding wording refined; focused regressions and formal acceptance pending. See the 2026-12-22 checkpoint below.
 Repository: amulbham/git-project-memory; branch development. Both branches public.
 Objective: public GPM methodology, two annotated templates, a curated acceptance example and planned article example, prompts and tests.
 Accepted direction: SPS substrate-independent; GPM Git-backed methodology previously called SPM. Historical Git-backed SPM references remain valid. Canonical internal SPM v0.2 unchanged.
@@ -59,3 +59,9 @@ Owner report [C2-R2](tests/results/C2-R2/OWNER_REPORT.md) at db26a6d038c4ff0cfa3
 Owner approved a targeted onboarding refinement: a single self-contained starter for starting, continuing or inheriting work; one useful question at a time; inspect authoritative records first; check branch, committed and local-only state; preserve collaborator limits; conditionally preserve existing artifacts; propose a concrete save destination and distinguish accessible versions from local saves. The first successful cold recovery is the recommended completion test, not an additional setup requirement. Confirm saved state, finalize the exact new-chat prompt, then test it against the reader's decisions and authority. Repeat at a later milestone if useful. See README.md, START.md, GETTING_STARTED.md and FIRST_HANDOFF.md. The revised guidance is a design refinement, not a new empirical result. Retest full persistence and generated-prompt cold recovery with disposable projects; previous acceptance and publication gates remain open. No fixture changes, main promotion or release.
 
 Checkpoint: [reader activation](checkpoints/2026-12-22-reader-activation.md).
+
+## Final guided onboarding refinement — 2026-12-22
+
+Owner approved targeted wording refinement after reader walkthrough review: distinguish setup, routine resume/takeover and actual handoff; reuse governing records without duplicates, preserve collaborator limits, prefer reachable links or labeled dated snapshots, explain named/dated non-Git versions, reconcile resolved questions and reserve the finish line for switching. Simplify starter formatting and keep the no-link fallback and explicit approval boundaries. README, START, GETTING_STARTED, FIRST_HANDOFF and WITHOUT_GIT now agree. No new empirical result, formal acceptance, release, main promotion or fixture changes. Focused regression and remote disposable save/readback/generated-prompt cold recovery remain pending.
+
+Checkpoint: [final guided onboarding refinement](checkpoints/2026-12-22-final-guided-onboarding-refinement.md).
