@@ -6,7 +6,7 @@ Use a project you know well enough to judge the answer. Allow a new assistant to
 
 ## First conversation
 
-1. Work on the draft. Decide something that affects the next step and explain why.
+1. Work on the project, whether or not a draft exists yet. Decide something that affects the next step and explain why.
 2. Reject an alternative for a reason. Leave one real question open.
 3. Keep a private answer key for comparison. Specify what the next assistant may do.
 4. Ask for a checkpoint and a handoff. Review the proposed record. Authorize only the intended updates, or save them yourself.
@@ -14,7 +14,7 @@ Use a project you know well enough to judge the answer. Allow a new assistant to
 
 ## New conversation
 
-Use the handoff’s location and recovery instructions. Leave the substantive answers out of the prompt. Attach a reviewed copy if the record is offline.
+Use the finalized handoff prompt and its location and recovery instructions. Leave the substantive answers out of the prompt. Attach or paste the reviewed copy if the record is offline. If your Git commit is local-only, ensure the new environment can actually reach it first; do not assume that committing also pushes.
 
 ```text
 Recover the project from [repository, branch, folder and last verified
@@ -42,6 +42,6 @@ Do not change anything or proceed with the next step.
 
 For a miss, first look at the saved record. If the detail is absent, improve the checkpoint. If present, confirm the assistant could open that version and any linked material. If it read the right passage but misunderstood it, clarify status, scope or which decision supersedes which. Review again before continuing.
 
-This checks practical recovery on one task. It cannot show that the record was the only source of context.
+If all checks match and the next assistant correctly reports any genuine gaps, you have demonstrated practical project continuity for this handoff. If something is inaccessible, resolve it before relying on recovery. Repeat at a later milestone with your own work. This checks practical recovery on one task; it cannot show that the record was the only source of context.
 
 [Return to the GPM guide](GETTING_STARTED.md)
