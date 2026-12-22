@@ -1,18 +1,18 @@
 # Adopt GPM for your own project
 
-[Start with one prompt](README.md#try-it) if you’d like the assistant to guide you. Already using GPM? Resume with your project’s handoff. The steps below are for readers who want to set up their own project.
+[Start with one prompt](README.md#try-it) if you’d like the assistant to guide you. Already using GPM? Resume from your project’s governing record or handoff; do not repeat setup or prepare a new handoff just to continue. The steps below are for readers who want to set up their own project.
 
 Choose one small, non-sensitive project. You need an objective, any constraints and permission to share the work. The Git path assumes basic familiarity with repositories, branches and commits.
 
 | Where are you starting? | First action |
 |---|---|
 | Starting a new project | Begin with one note and save working assets when they exist. |
-| Taking over from someone else | Read their authoritative record first; preserve its approval limits and label any personal snapshot separately. |
+| Taking over from someone else | Link their governing record if accessible; otherwise use a labeled dated copy, check for newer records and preserve approval limits. |
 | New to GitHub or unsure about access | [Create a practice repository and test the connection](GITHUB_BASICS.md) |
 | No Git access | [Use Markdown, a shared document or Asana](WITHOUT_GIT.md) |
 | Existing repository | Use the proposal below on the correct branch and folder. Preserve current work and conventions. |
 | Paper or software project | Substitute the [writing](templates/research-project/ADOPT.md) or [development](templates/development-project/ADOPT.md) prompt for step 1. |
-| Already set up | [Test your first handoff](FIRST_HANDOFF.md) |
+| Already set up | Resume from existing records; [test a handoff](FIRST_HANDOFF.md) when you want to switch. |
 
 Use only the prompts that fit your access. If the assistant cannot open the methodology, use the self-contained starter prompt or save a reviewed note with your objective, current work, decisions and reasons, rejected choices, open questions and next step. If it cannot write, use the manual option in step 2 and save later checkpoints yourself.
 
@@ -64,7 +64,7 @@ Review the resulting files and verification report. For existing projects approv
 Let's checkpoint. Follow the agreed scope. If you cannot save changes, give me the proposed updates to review and save.
 ```
 
-Use at meaningful milestones, before leaving a substantial work session, or when consequential decisions need preservation. The assistant reconciles authorized assets, decisions/rationale and current state under local conventions. Review the report, gaps and committed ref. A checkpoint is not blanket permission to merge, release or perform unrelated work.
+Use at meaningful milestones, before leaving a substantial work session, or when consequential decisions need preservation. The assistant reconciles authorized assets, decisions/rationale and current state under local conventions; removes answered questions from the open list and preserves consequential resolutions. Review the report, gaps and committed ref. A checkpoint is not blanket permission to merge, release or perform unrelated work.
 
 ## 4. Change conversations
 
@@ -74,7 +74,7 @@ Prepare a handoff and give me the prompt for a new chat.
 
 Review the handoff and paste its generated resume prompt into a compatible new conversation. The successor retrieves project records, checks the ref, reports current state and gaps before consequential work. Review recovery and authorize the next task. Routine resume does not require rereading evergreen methodology. If access is missing or state conflicts, resolve that before proceeding.
 
-You're ready to switch once the record and any existing working assets are saved somewhere the next conversation can reach, you have reopened them, and the finalized handoff names the exact reference or attachment. [Check the new conversation against your own decisions](FIRST_HANDOFF.md) before continuing. If recovery misses a detail or cannot access the work, correct the record or access and check again.
+Only when switching, reopen the governing record and any existing working assets, and finalize the handoff with the exact reachable version (a commit or named/dated document) or attachment/paste instructions. Reuse already-current records rather than creating a duplicate. [Check the new conversation against your own decisions](FIRST_HANDOFF.md) before continuing. If recovery misses a detail or cannot access the work, correct the record or access and check again.
 
 ## What you are maintaining
 
