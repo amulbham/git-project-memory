@@ -6,28 +6,36 @@ Maintain the project, not the conversation. GPM is a Git-backed architecture and
 
 ## Try it
 
-Copy this into the chat where you’re already working. If you’re starting fresh, describe your project in a sentence. You can try a handoff without Git.
+If your work lives in a chat, copy this into that chat. Otherwise, open a fresh chat, describe your project and provide any records you can share. It works without Git or access to the guide.
 
 ```text
-Help me pick up my work in a new chat without starting over.
+Help me start or continue a project so I can pick it up
+in another chat without starting over.
 
 Open this guide and walk me through one step at a time:
 https://raw.githubusercontent.com/amulbham/git-project-memory/development/START.md
 If that link fails, try:
 https://github.com/amulbham/git-project-memory/blob/development/START.md
 
-If you can't open either, say so. Ask what I'm working on.
-Help me draft a note I can save: goal, current work,
-decisions and reasons, rejected choices, open questions,
-and next agreed step. Mark unknowns. Include a provisional
-new-chat prompt to use after I save the note; point it to
-existing project records instead if I already have them.
-Ask the next chat to cite the note or records, flag gaps,
-and wait before changing anything. Remind me to save the
-working draft too. Don't change any files without my approval.
+If neither opens, say so and continue with these instructions.
+Ask only the next necessary question. If I have existing
+project records, inspect them first; preserve their decisions
+and approval limits. For a repository, check the branch,
+current version and any unsaved or uncommitted work.
+Otherwise, draft a note: goal, current work, decisions and
+reasons, rejected choices, open questions and next agreed
+step. Mark unknowns. Help me choose a place to save it.
+
+Give me a draft new-chat prompt now. Save any working
+artifacts too, if they exist. Ask for approval before any
+file changes. Once saved, help me reopen and check the
+note and work, then finalize the prompt with the exact
+location and version (or what to attach or paste).
+Tell the new chat to cite the records, flag gaps and
+wait before changing anything. Help me test the recovery.
 ```
 
-The [guided start](START.md) adapts to the tools you have. If the assistant can’t open the guide, it can still draft a note for you to save. Already have a handoff? Use it directly in a fresh chat.
+The [guided start](START.md) adapts to the tools you have. If the assistant can’t open the guide, it can still draft a note for you to save. Already have a handoff? Use it directly in a fresh chat. You are ready to try recovery when the project record, any existing working artifacts and the finalized next-chat prompt are saved somewhere the next conversation can reach. [Check your first recovery](FIRST_HANDOFF.md).
 
 ## Explore on your own
 
