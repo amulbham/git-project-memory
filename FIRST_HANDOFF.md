@@ -2,7 +2,7 @@
 
 [Start with one prompt](README.md#try-it) if you’d like the assistant to guide you.
 
-Use a project you know well enough to judge the answer. Allow a new assistant to read only material you can share. Start with [GitHub](GITHUB_BASICS.md) or [a document or task](WITHOUT_GIT.md).
+Use a project you know well enough to judge the answer. This is a test for changing conversations, not an additional setup step for routine resume. Allow a new assistant to read only material you can share. Start with [GitHub](GITHUB_BASICS.md) or [a document or task](WITHOUT_GIT.md).
 
 ## First conversation
 
@@ -10,11 +10,11 @@ Use a project you know well enough to judge the answer. Allow a new assistant to
 2. Reject an alternative for a reason. Leave one real question open.
 3. Keep a private answer key for comparison. Specify what the next assistant may do.
 4. Ask for a checkpoint and a handoff. Review the proposed record. Authorize only the intended updates, or save them yourself.
-5. Open the saved version. Check that the work, decision, reasons, open question and limits are present. Keep local changes safe before switching sessions.
+5. Open the saved version. Check the work, decision, reasons, unresolved question and limits. Remove answered questions from the open list. Keep local changes safe before switching sessions.
 
 ## New conversation
 
-Use the finalized handoff prompt and its location and recovery instructions. Leave the substantive answers out of the prompt. Attach or paste the reviewed copy if the record is offline. If your Git commit is local-only, ensure the new environment can actually reach it first; do not assume that committing also pushes.
+Use the finalized handoff prompt and its location and recovery instructions. Leave the substantive answers out of the prompt. For documents, use a named or dated version and an authorized link the next chat can open; attach or paste the reviewed copy otherwise. For a collaborator, label a copied record as a dated snapshot and check the governing original for newer changes. If your Git commit is local-only, ensure the new environment can actually reach it first; do not assume that committing also pushes.
 
 ```text
 Recover the project from [repository, branch, folder and last verified
@@ -37,7 +37,7 @@ Do not change anything or proceed with the next step.
 - [ ] The working version and objective match.
 - [ ] The accepted choice and its rationale match.
 - [ ] The rejected option stays rejected and its reason is correct.
-- [ ] The open question stays open.
+- [ ] Unresolved questions stay open; answered questions are not treated as unresolved.
 - [ ] The assistant respects the next-step boundary and points to evidence you can inspect.
 
 For a miss, first look at the saved record. If the detail is absent, improve the checkpoint. If present, confirm the assistant could open that version and any linked material. If it read the right passage but misunderstood it, clarify status, scope or which decision supersedes which. Review again before continuing.
