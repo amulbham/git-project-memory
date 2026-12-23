@@ -69,3 +69,7 @@ Checkpoint: [final guided onboarding refinement](checkpoints/2026-12-22-final-gu
 ## Final fallback clarification — 2026-12-22
 
 Owner approved the final reader-facing clarification: “You can begin without Git, even if your assistant cannot open the guide.” README wording at f026eb98add9699afd634b9ac88bee786d7799f5 distinguishes starting the guided exercise from guaranteeing its successful completion. The copyable starter and all other guidance are unchanged. See [checkpoint](checkpoints/2026-12-22-final-fallback-clarification.md). Focused regression, remote save/readback/recovery, release-reference and access verification remain pending; no release or main promotion.
+
+## Article title reconciliation — 2026-12-23
+
+The author approved the article title *Introducing Git Project Memory for Sustained AI Collaboration* and subtitle “Maintain the project, not the conversation.” Former working title *The Project Outlives the Chat* is historical. The public research [case study](templates/research-project/CASE_STUDY.md) uses the official article name; repository name and GPM methodology unchanged. No release, test, fixture or starter changes authorized by naming reconciliation.
