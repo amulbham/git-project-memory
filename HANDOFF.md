@@ -69,3 +69,7 @@ Owner approved the final reader-facing clarification: “You can begin without G
 ## Article title reconciliation — 2026-12-23
 
 The author approved the article title *Introducing Git Project Memory for Sustained AI Collaboration* and subtitle “Maintain the project, not the conversation.” Former working title *The Project Outlives the Chat* is historical. The public research [case study](templates/research-project/CASE_STUDY.md) uses the official article name; repository name and GPM methodology unchanged. No release, test, fixture or starter changes authorized by naming reconciliation.
+
+## v0.1.0 release-candidate preparation — 2026-12-23
+
+Owner authorized near-final candidate preparation. Reconciled reader-facing draft labels to candidate status, retained validation limitations and historical evidence, and added proposed citation metadata and [release readiness/notes](RELEASE.md). Active development URLs remain live until the verified tag exists; replace only the current reference URLs during finalization, not historical test records. Candidate citation title uses the official article title plus “(Companion Repository)” pending final author approval. No changes to starter instructions, examples' historical inputs, fixtures, license text, main, tag or release. Focused remote GitHub and fresh-session acceptance, public reference/DOI checks and separate promotion approval remain open.

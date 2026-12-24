@@ -1,5 +1,5 @@
 # Git Project Memory (GPM)
-Status: reconciled review draft v0.3
+Status: v0.3 reference for the v0.1.0 release candidate; formal behavioral validation incomplete.
 
 ## Definition
 Git Project Memory is a Git-based architecture and operating methodology for constructing, maintaining and recovering [Shared Project State](SPS.md). Previously developed under the name Shared Project Memory (SPM), GPM names the specific Git-backed methodology. Historical references to that methodology remain valid; other shared-memory architectures are not necessarily GPM.

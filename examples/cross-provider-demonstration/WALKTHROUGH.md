@@ -1,6 +1,6 @@
 # The Community Garden Coordinator's Guide — cross-provider walkthrough
 
-Author-approved companion development draft. Actual RUN-002, following RUN-001. Six historical ChatGPT inputs and two owner-pasted handoffs copied from indexed archive; private chat links excluded. Claude interactions summarized from curated evidence, not represented as exact original prompts. Handoff destination authentication and full traces unavailable.
+Author-approved observational walkthrough prepared for the v0.1.0 release candidate. Actual RUN-002, following RUN-001. Six historical ChatGPT inputs and two owner-pasted handoffs copied from indexed archive; private chat links excluded. Claude interactions summarized from curated evidence, not represented as exact original prompts. Handoff destination authentication and full traces unavailable.
 
 ## 1. ChatGPT establishes the project
 The same operating cycle now serves a hypothetical community garden guide, intended as a recurring coordinator reference.

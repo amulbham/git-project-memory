@@ -16,7 +16,7 @@ Choose one small, non-sensitive project. You need an objective, any constraints 
 
 Use only the prompts that fit your access. If the assistant cannot open the methodology, use the self-contained starter prompt or save a reviewed note with your objective, current work, decisions and reasons, rejected choices, open questions and next step. If it cannot write, use the manual option in step 2 and save later checkpoints yourself.
 
-Development draft. The links in prompts refer to the methodology under review. Use your own project as the target.
+Release-candidate guidance. The prompts reference the current development version until the first release is published. Use your own project as the target.
 
 ## 1. Initialize
 

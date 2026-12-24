@@ -1,5 +1,5 @@
 # Shared Project State (SPS)
-Status: reconciled review draft v0.3
+Status: v0.3 reference for the v0.1.0 release candidate; formal behavioral validation incomplete.
 
 ## Foundation
 Shared Project State is the persistent, addressable representation of a project's current work, relevant developmental records and governing decisions, accessible to authorized participants across sessions.

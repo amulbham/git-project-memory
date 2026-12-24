@@ -1,0 +1,22 @@
+# GPM v0.1.0 — initial public research release candidate
+
+**Status:** candidate only; not yet tagged, released or archived. This repository is a documentation, methodology, and reusable prompt/template artifact, not a trained model or a runtime engine.
+
+## Contents
+
+- [One guided start](README.md#try-it), [written adoption](GETTING_STARTED.md), [GitHub basics](GITHUB_BASICS.md), [without Git](WITHOUT_GIT.md), [first handoff](FIRST_HANDOFF.md).
+- [Foundations and reference guides](START_HERE.md), operating prompts and core, research and development templates.
+- Two selected observational walkthroughs, source-reconciled summaries and evidence limits. Historical checkpoints and testing records retained.
+- [MIT license](LICENSE) and proposed [citation metadata](CITATION.cff). Companion to the article *Introducing Git Project Memory for Sustained AI Collaboration* by Amul Bham; release metadata/title subject to final approval. No DOI yet.
+
+## Release gate
+
+- [ ] Complete focused guided-start regression and scoped disposable remote GitHub save/readback and actual generated-prompt fresh-session recovery. Keep exact inputs, observed actions, independent comparison and limits; retrieve the underlying evidence if available. Do not write to real projects or fixtures. [Test protocol](tests/GUIDED_START_TEST_PROTOCOL.md).
+- [ ] Confirm citation title and 0.1.0 version; verify tag availability. Complete public disclosure/history check and reference checks. Keep historical trial URLs unchanged.
+- [ ] Replace the seven active development-ref URL occurrences in README (two), GETTING_STARTED, prompts/INITIALIZE, prompts/ADAPT, and both template ADOPT files with v0.1.0; synchronize the exact starter with the article. Replace release-candidate labels with factual initial-release labels after gate acceptance. Do not create broken links in the current public development guide while the tag is absent. Test the candidate with the actual full commit SHA in both starter URLs.
+- [ ] Preserve all documented limits; never convert observational evidence into validated universal reliability. Verify before promoting this exact tree to main; preserve Git history. Main promotion, tag and public release require separate approval.
+- [ ] Connect Zenodo GitHub integration before publishing the tagged release. Confirm v0.1.0 archive, public access, version-specific DOI and metadata; link DOI to companion/article. Do not archive private research or experimental sources.
+
+## Proposed release notes
+
+Initial public reference for maintaining project continuity with Git and Markdown. Includes a guided adoption flow that begins with the reader's work, a no-Git starting path, checkpoint and fresh-session recovery guidance, architecture and operating principles, core and advanced templates, and two documented demonstrations. Existing project records and human approval govern writes. Cross-session and cross-provider recoveries are illustrative, not comparative performance or comprehensive reliability validation.

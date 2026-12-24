@@ -1,5 +1,5 @@
 # Initialize or adapt GPM
-Status: v0.3 reconciled review draft.
+Status: v0.3 reference for the v0.1.0 release candidate; formal behavioral validation incomplete.
 
 1. Inspect the target project read-only: objective, existing files, Git refs, roles, constraints, evidence and approval boundaries.
 2. Identify which SPS responsibilities are already satisfied and where continuity gaps exist.

@@ -1,6 +1,6 @@
 # The Route Shade Guide — observational walkthrough
 
-Author-approved companion development draft. Actual owner-operated RUN-001, December 6, 2026. Historical input blocks copied from the archived indexed packet, not rewritten tutorial prompts. Assistant outcomes below are labeled summaries of previously reconciled evidence, not verbatim replies. Private chat links excluded. The project is the unit of continuity; conversations are working surfaces.
+Author-approved observational walkthrough prepared for the v0.1.0 release candidate. Actual owner-operated RUN-001, December 6, 2026. Historical input blocks copied from the archived indexed packet, not rewritten tutorial prompts. Assistant outcomes below are labeled summaries of previously reconciled evidence, not verbatim replies. Private chat links excluded. The project is the unit of continuity; conversations are working surfaces.
 
 ## 1. Establish the project
 We began with a deliberately modest objective: a hypothetical guide to evaluating shade along walking routes, without empirical claims. We asked for an architecture before authorizing writes.

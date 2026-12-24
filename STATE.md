@@ -1,6 +1,6 @@
 # Project state
 
-Status: development; no released reference. Latest onboarding gate: final guided onboarding wording refined and fallback clarified; focused regressions and formal acceptance pending. See the 2026-12-22 checkpoint below.
+Status: v0.1.0 release candidate on development; no released reference. Latest onboarding gate: final guided onboarding wording refined and fallback clarified; focused regressions and formal acceptance pending. See the 2026-12-22 checkpoint below.
 Repository: amulbham/git-project-memory; branch development. Both branches public.
 Objective: public GPM methodology, two annotated templates, a curated acceptance example and planned article example, prompts and tests.
 Accepted direction: SPS substrate-independent; GPM Git-backed methodology previously called SPM. Historical Git-backed SPM references remain valid. Canonical internal SPM v0.2 unchanged.
@@ -9,7 +9,7 @@ Current gate: RUN-001 documented; curated worked example drafted at examples/acc
 Reference drafts: templates/core/, templates/research-project/, templates/development-project/ (synthetic examples, not validated implementations).
 Prompt drafts: prompts/ (INITIALIZE, ADAPT, CHECKPOINT, HANDOFF, RESUME, VERIFY). Evergreen onboarding is not required for routine resumption.
 Blueprint: docs/v0.1_SPM_Documentation_Blueprint.md (historical filename; controlling GPM amendment).
-Limits: no private source import, credentials, unreviewed history, reliability claims or main promotion. License and acceptance tests pending.
+Limits: no private source import, credentials, unreviewed history, reliability claims or main promotion. MIT LICENSE present; acceptance tests and release approval pending.
 
 ## 2026-12-08 observational walkthrough
 Author approved observational RUN-001 walkthrough for companion development. All 12 historical user inputs included; private chat links excluded; assistant outcomes labeled summaries. Observation precedes optional adoption; project state is curated, chats are working surfaces. No release/main promotion or fixture changes. Next RUN-002 observational draft, then lightweight adoption guide.
@@ -73,3 +73,7 @@ Owner approved the final reader-facing clarification: “You can begin without G
 ## Article title reconciliation — 2026-12-23
 
 The author approved the article title *Introducing Git Project Memory for Sustained AI Collaboration* and subtitle “Maintain the project, not the conversation.” Former working title *The Project Outlives the Chat* is historical. The public research [case study](templates/research-project/CASE_STUDY.md) uses the official article name; repository name and GPM methodology unchanged. No release, test, fixture or starter changes authorized by naming reconciliation.
+
+## v0.1.0 release-candidate preparation — 2026-12-23
+
+Owner authorized near-final candidate preparation. Reconciled reader-facing draft labels to candidate status, retained validation limitations and historical evidence, and added proposed citation metadata and [release readiness/notes](RELEASE.md). Active development URLs remain live until the verified tag exists; replace only the current reference URLs during finalization, not historical test records. Candidate citation title uses the official article title plus “(Companion Repository)” pending final author approval. No changes to starter instructions, examples' historical inputs, fixtures, license text, main, tag or release. Focused remote GitHub and fresh-session acceptance, public reference/DOI checks and separate promotion approval remain open.

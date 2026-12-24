@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this methodology or its reference materials, please cite this repository's versioned release."
+title: "Introducing Git Project Memory for Sustained AI Collaboration (Companion Repository)"
+authors:
+  - family-names: Bham
+    given-names: Amul
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/amulbham/git-project-memory"
+abstract: >-
+  A practical Git-backed methodology for maintaining and recovering shared project state across AI conversations, assistants and providers. This companion repository contains the guided start, foundational methodology, reusable prompts, annotated templates and observational walkthroughs. It preserves current artifacts, selected developmental records and governing decisions by reference. The demonstrations are bounded observations; formal acceptance and universal reliability are not established.
+keywords:
+  - "Artificial Intelligence"
+  - "Large Language Models"
+  - "AI Memory"
+  - "Git Project Memory"
+  - "Shared Project State"
+  - "Context Management"
+  - "Construction History"
+  - "Human–AI Collaboration"
+  - "Knowledge Management"
+  - "Version Control"
+  - "Decision Rationale"
+  - "AI Agents"

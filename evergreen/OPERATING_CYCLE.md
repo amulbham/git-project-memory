@@ -1,5 +1,5 @@
 # GPM operating cycle
-Status: v0.4 targeted refinement review draft; event-driven cadence and IWL responsibility approved.
+Status: v0.4 reference for the v0.1.0 release candidate; event-driven cadence and IWL responsibility approved. Formal behavioral validation incomplete.
 
 ## Resume
 Resolve project address, intended branch and current ref. Compare the live HEAD with any supplied anchor; report divergence and reconcile before proceeding. Pin retrieval to the resolved commit wherever tooling permits; disclose if a consistent snapshot cannot be established. Read STATE, relevant IWL entries and selected checkpoints/artifacts. Report objective, accepted decisions, gaps and next authorized action. Reconcile the relevant decisions and checkpoint claims against the actual authoritative artifact and relevant diff, not just against other memory records. Identify current controlling instructions and distinguish superseded history. Do not replay all history by default. Resolve the purpose-specific asset map and authoritative versions; retrieve only the work and memory records relevant to the task.

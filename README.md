@@ -2,7 +2,7 @@
 
 Maintain the project, not the conversation. GPM is a Git-backed architecture and operating methodology for constructing and maintaining Shared Project State across AI sessions.
 
-**Development draft — not a released reference.**
+**v0.1.0 release candidate — not yet released.** This is a practical research reference, with observational demonstrations and incomplete formal validation. See [release readiness](RELEASE.md).
 
 ## Try it
 

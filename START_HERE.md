@@ -1,6 +1,6 @@
 # Methodology and reference guides
 
-Development branch; methodology under review.
+v0.1.0 release candidate (not yet released). See [release readiness](RELEASE.md) and the evidence limits below.
 
 [Start with one prompt](README.md#try-it) if you’d like the assistant to guide you.
 
@@ -8,7 +8,7 @@ Development branch; methodology under review.
 
 ## Learn
 
-[SPS](evergreen/SPS.md) · [GPM](evergreen/GPM.md) · [Architecture](evergreen/ARCHITECTURE.md) · [Operating cycle](evergreen/OPERATING_CYCLE.md) · [Initialization](evergreen/INITIALIZATION.md). Five foundation review drafts; IWL responsibility and event-driven cadence approved.
+[SPS](evergreen/SPS.md) · [GPM](evergreen/GPM.md) · [Architecture](evergreen/ARCHITECTURE.md) · [Operating cycle](evergreen/OPERATING_CYCLE.md) · [Initialization](evergreen/INITIALIZATION.md). Five foundation documents; IWL responsibility and event-driven cadence approved. Formal behavioral validation remains incomplete.
 
 ## Observe and adopt
 

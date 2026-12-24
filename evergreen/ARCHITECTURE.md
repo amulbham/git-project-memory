@@ -1,5 +1,5 @@
 # GPM architecture
-Status: v0.4 targeted refinement review draft. IWL responsibility and event-driven cadence approved; wording remains under review.
+Status: v0.4 reference for the v0.1.0 release candidate. IWL responsibility and event-driven cadence approved; formal behavioral validation incomplete.
 
 GPM combines native Git infrastructure, intentional memory structure and operating procedures. See SPS.md and GPM.md.
 
