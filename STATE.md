@@ -1,6 +1,6 @@
 # Project state
 
-Status: v0.1.0 release candidate on development; no released reference. Latest onboarding gate: final guided onboarding wording refined and fallback clarified; focused regressions and formal acceptance pending. See the 2026-12-22 checkpoint below.
+Status: v0.1.0 release candidate on development; no released reference. Latest onboarding gate: scoped remote checkpoint/readback and fresh-session recovery accepted with qualifications on 2026-12-24; broader formal validation and release gates remain pending. See the 2026-12-22 checkpoint below.
 Repository: amulbham/git-project-memory; branch development. Both branches public.
 Objective: public GPM methodology, two annotated templates, a curated acceptance example and planned article example, prompts and tests.
 Accepted direction: SPS substrate-independent; GPM Git-backed methodology previously called SPM. Historical Git-backed SPM references remain valid. Canonical internal SPM v0.2 unchanged.
@@ -9,7 +9,7 @@ Current gate: RUN-001 documented; curated worked example drafted at examples/acc
 Reference drafts: templates/core/, templates/research-project/, templates/development-project/ (synthetic examples, not validated implementations).
 Prompt drafts: prompts/ (INITIALIZE, ADAPT, CHECKPOINT, HANDOFF, RESUME, VERIFY). Evergreen onboarding is not required for routine resumption.
 Blueprint: docs/v0.1_SPM_Documentation_Blueprint.md (historical filename; controlling GPM amendment).
-Limits: no private source import, credentials, unreviewed history, reliability claims or main promotion. MIT LICENSE present; acceptance tests and release approval pending.
+Limits: no private source import, credentials, unreviewed history, reliability claims or main promotion. MIT LICENSE present; scoped remote acceptance complete, broader validation and release approval pending.
 
 ## 2026-12-08 observational walkthrough
 Author approved observational RUN-001 walkthrough for companion development. All 12 historical user inputs included; private chat links excluded; assistant outcomes labeled summaries. Observation precedes optional adoption; project state is curated, chats are working surfaces. No release/main promotion or fixture changes. Next RUN-002 observational draft, then lightweight adoption guide.
@@ -77,3 +77,7 @@ The author approved the article title *Introducing Git Project Memory for Sustai
 ## v0.1.0 release-candidate preparation — 2026-12-23
 
 Owner authorized near-final candidate preparation. Reconciled reader-facing draft labels to candidate status, retained validation limitations and historical evidence, and added proposed citation metadata and [release readiness/notes](RELEASE.md). Active development URLs remain live until the verified tag exists; replace only the current reference URLs during finalization, not historical test records. Candidate citation title uses the official article title plus “(Companion Repository)” pending final author approval. No changes to starter instructions, examples' historical inputs, fixtures, license text, main, tag or release. Focused remote GitHub and fresh-session acceptance, public reference/DOI checks and separate promotion approval remain open.
+
+## Scoped release acceptance — 2026-12-24
+
+Owner accepted the reported end-to-end remote checkpoint and fresh-session recovery result for methodology a5237fc45c7084bad48f272fdbf9323ef25b2adb, with independently verified remote commit/file/scope integrity and retained transcript/isolation limitations. See [qualified review](tests/results/RELEASE-ACCEPTANCE/REVIEW.md). The scoped requirement is closed; formal comprehensive validation, earlier evidence gaps, focused edge-case coverage and release gates remain distinct. No starter, guide instruction, private test artifact, main or release change.

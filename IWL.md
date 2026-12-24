@@ -91,3 +91,7 @@ The author approved the article title *Introducing Git Project Memory for Sustai
 ## v0.1.0 release-candidate preparation — 2026-12-23
 
 Owner authorized near-final candidate preparation. Reconciled reader-facing draft labels to candidate status, retained validation limitations and historical evidence, and added proposed citation metadata and [release readiness/notes](RELEASE.md). Active development URLs remain live until the verified tag exists; replace only the current reference URLs during finalization, not historical test records. Candidate citation title uses the official article title plus “(Companion Repository)” pending final author approval. No changes to starter instructions, examples' historical inputs, fixtures, license text, main, tag or release. Focused remote GitHub and fresh-session acceptance, public reference/DOI checks and separate promotion approval remain open.
+
+## Scoped release acceptance — 2026-12-24
+
+Owner accepted the reported end-to-end remote checkpoint and fresh-session recovery result for methodology a5237fc45c7084bad48f272fdbf9323ef25b2adb, with independently verified remote commit/file/scope integrity and retained transcript/isolation limitations. See [qualified review](tests/results/RELEASE-ACCEPTANCE/REVIEW.md). The scoped requirement is closed; formal comprehensive validation, earlier evidence gaps, focused edge-case coverage and release gates remain distinct. No starter, guide instruction, private test artifact, main or release change.

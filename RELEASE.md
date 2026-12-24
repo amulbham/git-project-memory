@@ -11,7 +11,8 @@
 
 ## Release gate
 
-- [ ] Complete focused guided-start regression and scoped disposable remote GitHub save/readback and actual generated-prompt fresh-session recovery. Keep exact inputs, observed actions, independent comparison and limits; retrieve the underlying evidence if available. Do not write to real projects or fixtures. [Test protocol](tests/GUIDED_START_TEST_PROTOCOL.md).
+- [x] Scoped disposable remote GitHub save/readback and actual generated-prompt fresh-session recovery: owner accepted reported PASS and independently reconciled remote artifacts/scope. See [qualified review](tests/results/RELEASE-ACCEPTANCE/REVIEW.md); transcripts/isolation not independently attested. Preserve the exact tested methodology pin and unchanged starter.
+- [ ] Reconcile remaining focused regression and underlying earlier evidence obligations; do not turn exploratory walkthroughs or this one run into generalized reliability. [Test protocol](tests/GUIDED_START_TEST_PROTOCOL.md). Do not write to real projects or fixtures.
 - [ ] Confirm citation title and 0.1.0 version; verify tag availability. Complete public disclosure/history check and reference checks. Keep historical trial URLs unchanged.
 - [ ] Replace the seven active development-ref URL occurrences in README (two), GETTING_STARTED, prompts/INITIALIZE, prompts/ADAPT, and both template ADOPT files with v0.1.0; synchronize the exact starter with the article. Replace release-candidate labels with factual initial-release labels after gate acceptance. Do not create broken links in the current public development guide while the tag is absent. Test the candidate with the actual full commit SHA in both starter URLs.
 - [ ] Preserve all documented limits; never convert observational evidence into validated universal reliability. Verify before promoting this exact tree to main; preserve Git history. Main promotion, tag and public release require separate approval.

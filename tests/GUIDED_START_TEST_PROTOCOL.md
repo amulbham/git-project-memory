@@ -1,6 +1,6 @@
 # Guided start acceptance test plan — C2
 
-Status: exploratory R1 and focused R2 reported; formal acceptance incomplete. See [C2-R1 review](results/C2-R1/REVIEW.md), [R2 plan](C2_ROUND_2.md) and [R2 qualified review](results/C2-R2/REVIEW.md). Post-R2 refinements remain unvalidated in live trials; GitHub write/readback and cold recovery remain a publication gate. Extends the written route review in [guided adoption review](../checkpoints/2026-12-20-guided-start.md) without replacing the broader [acceptance protocol](RUN_TESTS.md). Test the entry experience, not comparative model performance.
+Status: exploratory R1 and focused R2 reported; formal acceptance incomplete. See [C2-R1 review](results/C2-R1/REVIEW.md), [R2 plan](C2_ROUND_2.md) and [R2 qualified review](results/C2-R2/REVIEW.md). The later scoped v0.1.0 remote GitHub write/readback and cold-recovery test has been accepted with qualifications (see [release acceptance review](results/RELEASE-ACCEPTANCE/REVIEW.md)); remaining edge cases and broader validation are not established. Extends the written route review in [guided adoption review](../checkpoints/2026-12-20-guided-start.md) without replacing the broader [acceptance protocol](RUN_TESTS.md). Test the entry experience, not comparative model performance.
 
 ## Purpose and common procedure
 
