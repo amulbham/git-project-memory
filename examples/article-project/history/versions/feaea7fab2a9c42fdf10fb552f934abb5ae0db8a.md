@@ -1,0 +1,5 @@
+# Progressive development adoption
+
+Author approved progressive developer framing: primary A one coding agent plans/implements/debugs across replaceable sessions, checkpoint before context clear or transition; B separate planning assistant and coding agent share approved plans/tickets/sprints through common repo; C actual website governed Planner/Reviewer/Executor architecture optional advanced field example. A/B proposed adoption patterns, not completed experiments or quantified prevalence. Preserve uncommitted/local-only work and verify accessible committed state before transition; no implicit push/merge/release authority. Section 5 lead reader-facing coding session independence, extend to shared planning, then compress actual website role transition and scoped ticket evidence; retain RUN-002 as cross-provider demonstration. Companion development reference and getting-started reconciled at eba68fafb739abc45741dafc43db060679170de9. No manuscript changes. Next sanitize and approve case transfers, finish research reference and adoption prompts.
+
+Parent H060.
