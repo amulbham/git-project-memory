@@ -6,17 +6,17 @@ Maintain the project, not the conversation. GPM is a Git-backed architecture and
 
 ## Try it
 
-Paste this into the chat with your work, or use a fresh chat if it spans several conversations or already has its own records. Add a sentence about your project below the prompt and share any permitted notes or drafts. You can begin without Git, even if your assistant cannot open the guide.
+Paste this into the chat with your work, or use a fresh chat if it spans several conversations or already has its own records. Add a sentence about your project below the prompt and share any permitted notes or drafts. You can begin without Git. If your assistant cannot retrieve the guide text, the prompt still works as a starting point.
 
 ```text
 Help me start, resume or hand off my project.
 
 Open this guide and walk me through one step at a time:
 https://raw.githubusercontent.com/amulbham/git-project-memory/development/START.md
-If that fails, try:
+If that fails or returns only a summary, try:
 https://github.com/amulbham/git-project-memory/blob/development/START.md
 
-If neither opens, say so and continue below. Ask one necessary question at a time. Get my approval before saving or changing records or working files.
+If neither provides the guide text, say so and continue below. Ask one necessary question at a time. Get my approval before saving or changing records or working files, including handoff exports.
 
 Read existing project records first. Check what is current; preserve decisions and approval limits; flag gaps. For Git, check the branch, commit and uncommitted work.
 
@@ -25,14 +25,16 @@ If no useful record exists, draft a note: goal, current work, decisions and reas
 If resuming, report the current state and next permitted step without duplicating records. If setting up, propose where to save the record. When switching, draft a new-chat prompt; help save and reopen the record and any existing work. Finalize the prompt with a reachable version (a dated document or Git commit) or exact attach/paste instructions. Ask the next chat to cite records, flag gaps and wait before changing anything. Help me check recovery.
 ```
 
-The [guided start](START.md) adapts to the tools you have. If the assistant can’t open the guide, it can still draft a note for you to save. Already have a handoff? Use it directly in a fresh chat. Resuming existing work requires no duplicate note or new setup. When switching, reopen the saved record and any existing work, and keep the finalized prompt with a reachable link, dated copy or exact version. [Check your first recovery](FIRST_HANDOFF.md).
+The [guided start](START.md) adapts to the tools you have. If the assistant can’t open the guide, it can still draft a note for you to save. Already have a handoff? Use it directly in a fresh chat. Resuming existing work requires no duplicate note or new setup. When switching, reopen the saved record and any existing work, and keep the finalized prompt with a reachable link, dated copy or exact version. [Check your first recovery](FIRST_HANDOFF.md) ([plain text](https://raw.githubusercontent.com/amulbham/git-project-memory/development/FIRST_HANDOFF.md)).
 
 ## Explore on your own
+
+If a GitHub page won't load, use the plain-text link or replace `https://github.com/amulbham/git-project-memory/blob/REF/` with `https://raw.githubusercontent.com/amulbham/git-project-memory/REF/`, keeping the same branch, tag or full commit and file path. The plain-text links below point to the current development guide; for a pinned copy use its exact ref.
 
 - [Written setup guide](GETTING_STARTED.md) · [GitHub basics](GITHUB_BASICS.md) · [Without Git](WITHOUT_GIT.md) · [Test a handoff](FIRST_HANDOFF.md)
 
 - [Understand the methodology](START_HERE.md)
-- **Explore a real research project:** [Examine the project records and retained Construction History of the article introducing GPM](examples/article-project/README.md).
+- **Explore a real research project:** [Examine the project records and retained Construction History of the article introducing GPM](examples/article-project/README.md) ([plain text](https://raw.githubusercontent.com/amulbham/git-project-memory/development/examples/article-project/README.md)). You can ask questions without starting a project.
 - [See it working: Route Shade Guide](examples/acceptance-demonstration/WALKTHROUGH.md) and [Community Garden Guide](examples/cross-provider-demonstration/WALKTHROUGH.md)
 - Explore [research and writing](templates/research-project/README.md) or [software development](templates/development-project/README.md) references, each with a case study and adoption prompt.
 

@@ -21,7 +21,20 @@ You can ask whatever interests you. For example:
 - Where might GPM fail, and what evidence would strengthen or challenge the author's conclusions?
 - What could I adapt for my own work without adopting the entire architecture?
 
+If the GitHub page fails or returns only a summary, try the plain-text route. Preserve the exact ref: replace `https://github.com/amulbham/git-project-memory/blob/REF/` with `https://raw.githubusercontent.com/amulbham/git-project-memory/REF/` and keep the file path. For the current development entry, use [plain text](https://raw.githubusercontent.com/amulbham/git-project-memory/development/examples/article-project/README.md); if you were given a pinned link, use its exact ref instead. If your tool still returns a summary, say so, avoid presenting paraphrases as exact quotations, and ask for the relevant file or excerpt when precision matters.
+
 You do not need Git expertise or to perform any setup to explore the browseable records. The optional [guided start](../../README.md#try-it) remains the entry point for adopting GPM in your own project.
+
+## Where to look
+
+| If you're interested in… | Start with |
+|---|---|
+| How the thesis evolved | [Decision ledger (PVP-024–027)](project/editorial/IWL.md) · [H001](history/snapshots/H001.md) · [H008](history/snapshots/H008.md) |
+| How drafting authority changed | [H011](history/snapshots/H011.md) · [H012](history/snapshots/H012.md) · [H013](history/snapshots/H013.md) · [H014](history/snapshots/H014.md) |
+| Why onboarding changed and what was tested | [Guided-entry decision](project/checkpoints/v0.42delta_Guided_Entry_Decision.md) · [Reader retest](project/checkpoints/v0.50delta_Reader_Retest_and_Publication_Gates.md) · [Release acceptance](project/checkpoints/v0.58delta_Release_Acceptance_Reconciliation.md) |
+| What the archive preserves and what it omits | [Provenance and disclosure limits](project/PROVENANCE.md) |
+
+These are starting points, not a prescribed interpretation. Milestone manifests lead to retained file versions; follow the relevant records rather than relying on a commit subject alone.
 
 ## Browse the records
 
@@ -30,7 +43,7 @@ You do not need Git expertise or to perform any setup to explore the browseable 
 - [Browse 138 historical milestones](history/INDEX.md) or [versions by file](history/BY_FILE.md)
 - [Provenance and disclosure limits](project/PROVENANCE.md)
 
-The historical records and the private-preview curation files are preserved as tested. Their status labels, links and authorizations belong to that archived context; they do not describe current publication status or authorize actions. The archive is distinct from any later published manuscript. The recorded history is selective, not a transcript of every conversation.
+The historical records and the private-preview curation files are preserved as tested. The opening phase summary in the archived STATE can lag its later dated entries; inspect the latest relevant governing entry and corroborating records rather than treating the first heading as authoritative. Their status labels, links and authorizations belong to that archived context; they do not describe current publication status or authorize actions. The archive is distinct from any later published manuscript. The recorded history is selective, not a transcript of every conversation.
 
 ## Inspect the Git replay locally
 

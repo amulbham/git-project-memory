@@ -9,12 +9,12 @@ Use a project you know well enough to judge the answer. This is a test for chang
 1. Work on the project, whether or not a draft exists yet. Decide something that affects the next step and explain why.
 2. Reject an alternative for a reason. Leave one real question open.
 3. Keep a private answer key for comparison. Specify what the next assistant may do.
-4. Ask for a checkpoint and a handoff. Review the proposed record. Authorize only the intended updates, or save them yourself.
+4. Ask for a checkpoint and a handoff. Review the proposed record. Authorize the intended saves and any handoff exports before they happen, or save them yourself. A request to prepare a handoff is not in itself permission to write.
 5. Open the saved version. Check the work, decision, reasons, unresolved question and limits. Remove answered questions from the open list. Keep local changes safe before switching sessions.
 
 ## New conversation
 
-Use the finalized handoff prompt and its location and recovery instructions. Leave the substantive answers out of the prompt. For documents, use a named or dated version and an authorized link the next chat can open; attach or paste the reviewed copy otherwise. For a collaborator, label a copied record as a dated snapshot and check the governing original for newer changes. If your Git commit is local-only, ensure the new environment can actually reach it first; do not assume that committing also pushes.
+Use the finalized handoff prompt and its location and recovery instructions. Leave the substantive answers out of the prompt. For documents, use a named or dated version and an authorized link the next chat can open; attach or paste the reviewed copy otherwise. For a collaborator, label a copied record as a dated snapshot and check the governing original for newer changes. If your Git commit is local-only, ensure the new environment can actually reach it first. If it cannot, approve and export a reviewed copy of the record and work or a suitable Git bundle, then attach or paste the exact material. Do not assume committing also pushes, or that attachments verify a Git branch or HEAD.
 
 ```text
 Recover the project from [repository, branch, folder and last verified
