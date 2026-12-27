@@ -32,6 +32,7 @@ The [guided start](START.md) adapts to the tools you have. If the assistant can�
 - [Written setup guide](GETTING_STARTED.md) · [GitHub basics](GITHUB_BASICS.md) · [Without Git](WITHOUT_GIT.md) · [Test a handoff](FIRST_HANDOFF.md)
 
 - [Understand the methodology](START_HERE.md)
+- **Explore a real research project:** [Examine the project records and retained Construction History of the article introducing GPM](examples/article-project/README.md).
 - [See it working: Route Shade Guide](examples/acceptance-demonstration/WALKTHROUGH.md) and [Community Garden Guide](examples/cross-provider-demonstration/WALKTHROUGH.md)
 - Explore [research and writing](templates/research-project/README.md) or [software development](templates/development-project/README.md) references, each with a case study and adoption prompt.
 
