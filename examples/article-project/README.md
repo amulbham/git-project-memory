@@ -21,7 +21,7 @@ You can ask whatever interests you. For example:
 - Where might GPM fail, and what evidence would strengthen or challenge the author's conclusions?
 - What could I adapt for my own work without adopting the entire architecture?
 
-If the GitHub page fails or returns only a summary, try the plain-text route. Preserve the exact ref: replace `https://github.com/amulbham/git-project-memory/blob/REF/` with `https://raw.githubusercontent.com/amulbham/git-project-memory/REF/` and keep the file path. For the current development entry, use [plain text](https://raw.githubusercontent.com/amulbham/git-project-memory/development/examples/article-project/README.md); if you were given a pinned link, use its exact ref instead. If your tool still returns a summary, say so, avoid presenting paraphrases as exact quotations, and ask for the relevant file or excerpt when precision matters.
+If the GitHub page fails or returns only a summary, try the plain-text route. Preserve the exact ref: replace `https://github.com/amulbham/git-project-memory/blob/REF/` with `https://raw.githubusercontent.com/amulbham/git-project-memory/REF/` and keep the file path. The [development plain-text entry](https://raw.githubusercontent.com/amulbham/git-project-memory/development/examples/article-project/README.md) tracks a moving branch. If you were given a pinned link, replace development with that exact ref before fetching; do not silently change versions. If your tool still returns a summary, say so, avoid presenting paraphrases as exact quotations, and ask for the relevant file or excerpt when precision matters.
 
 You do not need Git expertise or to perform any setup to explore the browseable records. The optional [guided start](../../README.md#try-it) remains the entry point for adopting GPM in your own project.
 
@@ -35,6 +35,14 @@ You do not need Git expertise or to perform any setup to explore the browseable 
 | What the archive preserves and what it omits | [Provenance and disclosure limits](project/PROVENANCE.md) |
 
 These are starting points, not a prescribed interpretation. Milestone manifests lead to retained file versions; follow the relevant records rather than relying on a commit subject alone.
+
+**Direct historical sources for the drafting question.** If your fetch tool summarizes a milestone manifest and omits its file-version links, open the records themselves at the frozen archive commit:
+
+- H011 governing STATE: https://raw.githubusercontent.com/amulbham/git-project-memory/497f2d241482fee3fa73c42793e4f57ae038a200/examples/article-project/history/versions/50a36dd499974b693f638d3547dd0fa965467e35.md
+- H011 handoff (also retained at H014): https://raw.githubusercontent.com/amulbham/git-project-memory/497f2d241482fee3fa73c42793e4f57ae038a200/examples/article-project/history/versions/fcd9c12b18e58aaaaa6321e05ce81fc997ce312b.md
+- H014 governing STATE: https://raw.githubusercontent.com/amulbham/git-project-memory/497f2d241482fee3fa73c42793e4f57ae038a200/examples/article-project/history/versions/024e01876b5ccb615bd550a2f78727833ee460e5.md
+
+These links identify the actual retained version files, not the manifests or the latest STATE. If a tool still returns only summaries, disclose the limitation and do not claim an exact quotation. The archive pin is intentional; do not substitute the current development ref for these historical evidence links.
 
 ## Browse the records
 
