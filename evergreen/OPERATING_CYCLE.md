@@ -19,6 +19,20 @@ Recheck live HEAD against the inspected snapshot and confirm permission. Prepare
 
 A checkpoint is written for someone who was not present. It is not a transcript. An IWL entry is a compact decision record; a checkpoint captures the broader milestone. Link rather than duplicate. Do not fabricate missing rationale or evidence.
 
+## Reconcile accumulated state
+
+At an authorized checkpoint, keep STATE current by replacing outdated entries. Preserve consequential decisions and their reasons in IWL or an equivalent record, milestone context in checkpoints when warranted, and exact prior versions in retained Git history. Retain any binding constraint, unresolved obligation, current artifact reference and next approval gate. Update optional HANDOFF only when navigation or operating conventions change.
+
+If STATE or HANDOFF has become a historical log, propose a scoped reconciliation before writing:
+
+1. Identify the actual governing ref and retain the exact prior record at a reachable version. If history is not safely retained or Git is absent, preserve an authorized dated snapshot or equivalent before replacing anything.
+2. Classify content: current authority and obligations, consequential decision lineage, milestone context, obsolete instructions, and unresolved conflicts. Reconcile against the actual work; never assume the latest dated entry is authorized.
+3. Propose a concise current record using the [core STATE template](../templates/core/STATE.md) or equivalent, with references to the retained reasons and evidence. In a combined note, separate the current-state section from decision/history sections. Keep historical records intact and avoid duplicate copies where the existing retained version suffices.
+4. Obtain approval for the exact changes. Verify that active constraints, unresolved issues, authoritative work and next permitted action remain recoverable; reopen the saved record and its governing references at the intended revision. Check before/after size as a diagnostic, not a pass criterion. If gaps or conflicts remain, flag them and stop affected work rather than silently removing them.
+5. For a material consolidation, recommend a read-only fresh-session recovery check against the old governing state and actual work. Record what was actually verified; static readback is not behavioral acceptance.
+
+This is maintenance of the same project, not new scaffolding, history rewriting, or permission to prune evidence. No automatic migration.
+
 ## Checkpoint initiation and context drift
 The human may request a checkpoint at any time. The assistant should proactively recommend one after consequential decisions accumulate, at a meaningful milestone, or when continuity is at risk. Preserve accepted decisions promptly in the IWL at an authorized write boundary; checkpoint broader context before it becomes difficult to recover. Context length is a secondary signal, not a fixed threshold. Re-read relevant authoritative records during the same session when needed, not only at handoff. This is intended to mitigate lost-in-the-middle and decision drift, not a demonstrated guarantee or measured improvement. Recommendation does not confer write permission.
 

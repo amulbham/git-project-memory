@@ -27,6 +27,14 @@ Examples are illustrative, not required layouts. A project may distribute these 
 
 Minimal suggested structure: STATE.md, IWL.md, working files and checkpoints/ as needed. An empty ledger may be initialized; existing equivalent decision records can satisfy its responsibility. Do not duplicate existing systems. Developed projects may add through-line, glossary, evidence register and domain-specific records. Coordinated projects may add scoped roles, tickets, branch policies and verification records. These are scaling patterns, not maturity requirements.
 
+## Keep current state bounded
+
+STATE is a living projection of the current operational condition, not the project's running history. Keep the core [STATE schema](../templates/core/STATE.md) or an equivalent: objective, status/current phase, accepted direction, authoritative work, open issues, next gate, governing constraints and recovery references. Reconcile and replace outdated current-state entries rather than appending successive snapshots to them. Preserve still-binding decisions and unresolved obligations; link their full rationale, earlier versions and milestone details in the appropriate retained records.
+
+For a separate STATE file, a few hundred words is a useful starting target (roughly 200–400 for lightweight projects, 400–800 for more involved ones). These are illustrative review prompts, not limits or evidence of optimal context size. Use more space when necessary to preserve current authority, obligations or recovery; never truncate meaningful information merely to meet a budget. An expanding dated log, duplicated handoff or conflicting current instructions is a signal to reconcile. If a small project combines responsibilities in one file, keep the current-state section distinct from decisions and historical notes. HANDOFF should route to the current records, not duplicate them.
+
+For existing accumulated records, use the [bounded-state reconciliation procedure](OPERATING_CYCLE.md#reconcile-accumulated-state). Retain Construction History by reference, not by requiring the next session to read it all.
+
 ## Intellectual Work Ledger (IWL)
 Use a Markdown ledger with stable IDs, date, decision, rationale, status and affected artifact references. Include authority, alternatives, evidence and supersession links when material. Record consequential choices, not every turn. Preserve prior decisions and append explicit supersession or correction events. An accepted decision is not necessarily a verified factual claim or permission to execute. Proposed entries remain proposals until approved. Git history preserves edits but the ledger should expose meaningful lineage without requiring exhaustive diff traversal.
 

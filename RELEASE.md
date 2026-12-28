@@ -17,7 +17,8 @@
 - [ ] Confirm citation title and 0.1.0 version; verify tag availability. Complete public disclosure/history check and reference checks. Keep historical trial URLs unchanged.
 - [ ] Replace active development-ref URLs in README, START, GETTING_STARTED, the article-project reader entry, prompts/INITIALIZE, prompts/ADAPT, and both template ADOPT files with v0.1.0 (including plain-text fallbacks); synchronize the exact starter with the article. Replace release-candidate labels with factual initial-release labels after gate acceptance. Do not create broken links in the current public development guide while the tag is absent. Test the candidate with the actual full commit SHA in both starter URLs. For a reader given a pinned ref, preserve that ref in raw fallbacks (including recovery links); retain the immutable archived file-version URLs intentionally.
 - [ ] Preserve all documented limits; never convert observational evidence into validated universal reliability. Verify before promoting this exact tree to main; preserve Git history. Main promotion, tag and public release require separate approval.
-- [ ] Connect Zenodo GitHub integration before publishing the tagged release. Confirm v0.1.0 archive, public access, version-specific DOI and metadata; link DOI to companion/article. Do not archive private research or experimental sources.
+- [ ] Verify the tagged repository and public access. The article has its own DOI and references this single public repository; no separate repository deposit is required. Do not archive private research or experimental sources.
+- [ ] Verify the bounded STATE maintenance guidance and template agree with the article; preserve the frozen article archive and existing test evidence. The refinement is not independently behaviorally retested.
 
 ## Proposed release notes
 

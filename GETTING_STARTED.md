@@ -64,7 +64,7 @@ Review the resulting files and verification report. For existing projects approv
 Let's checkpoint. Follow the agreed scope. If you cannot save changes, give me the proposed updates to review and save.
 ```
 
-Use at meaningful milestones, before leaving a substantial work session, or when consequential decisions need preservation. The assistant reconciles authorized assets, decisions/rationale and current state under local conventions; removes answered questions from the open list and preserves consequential resolutions. Review the report, gaps and committed ref. A checkpoint is not blanket permission to merge, release or perform unrelated work.
+Use at meaningful milestones, before leaving a substantial work session, or when consequential decisions need preservation. The assistant reconciles authorized assets, decisions/rationale and current state under local conventions; removes answered questions from the open list and preserves consequential resolutions. Review the report, gaps and committed ref. Keep the current-state record concise: reconcile and replace outdated entries, preserve their relevant history in retained decisions, checkpoints or versions, and keep active constraints and unresolved issues recoverable. See [how to reconcile accumulated state](evergreen/OPERATING_CYCLE.md#reconcile-accumulated-state). A checkpoint is not blanket permission to merge, release or perform unrelated work.
 
 ## 4. Change conversations
 
